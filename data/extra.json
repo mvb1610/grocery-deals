@@ -1,60 +1,10 @@
 {
- "scanned": "2026-11-29T18:42:19.516Z",
+ "scanned": "2026-11-30T23:25:06.096Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
-    {
-     "id": 9003110187663,
-     "n": "Angus Beef Burgers, Frozen, 852g BOX",
-     "b": "Cardinal Roadhouse",
-     "p": 13.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/angus-beef-burgers-1771601189.jpg",
-     "vf": "2026-11-25T00:00:00-05:00",
-     "vt": "2026-11-29T23:59:59-05:00"
-    },
-    {
-     "id": 9004216810110,
-     "n": "Stewing Beef, Aged to Perfection",
-     "b": "Cut From Canada AA",
-     "p": 9.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/stewing_beef.jpg",
-     "vf": "2026-11-25T00:00:00-05:00",
-     "vt": "2026-11-29T23:59:59-05:00"
-    },
-    {
-     "id": 9000124108751,
-     "n": "Bacon, Lazy Maple, 375g",
-     "b": "Maple Leaf",
-     "p": 4.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/bacon-1782484221.jpg",
-     "vf": "2026-11-25T00:00:00-05:00",
-     "vt": "2026-11-29T23:59:59-05:00"
-    },
-    {
-     "id": 9002780672106,
-     "n": "Bone-in Chicken Thighs",
-     "b": "Ontario's Finest",
-     "p": 3.69,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/bone-in-chicken-thighs-1636742870.jpeg",
-     "vf": "2026-11-25T00:00:00-05:00",
-     "vt": "2026-11-29T23:59:59-05:00"
-    },
-    {
-     "id": 9000539373634,
-     "n": "Red Seedless Grapes",
-     "b": "",
-     "p": 2.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/red_seedless_grapes.jpg",
-     "vf": "2026-11-04T00:00:00-05:00",
-     "vt": "2026-11-29T23:59:59-05:00"
-    },
     {
      "id": 9002661946946,
      "n": "Juicy Jumbos, All Beef, 375g",
@@ -124,6 +74,56 @@
      "img": "https://portal.lococos.ca/images/flyer/front/raspberries-1637334858.jpeg",
      "vf": "2026-11-18T00:00:00-05:00",
      "vt": "2026-12-01T23:59:59-05:00"
+    },
+    {
+     "id": 9003870601730,
+     "n": "AAA Whole Beef Brisket, Aged to Perfection,",
+     "b": "Cut From Canada AAA",
+     "p": 5.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/beef_brisket_whole.jpg",
+     "vf": "2026-11-30T00:00:00-05:00",
+     "vt": "2026-12-03T23:59:59-05:00"
+    },
+    {
+     "id": 9001502228196,
+     "n": "Romaine Hearts, 3 PACK",
+     "b": "",
+     "p": 2.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/romaine_hearts2.jpg",
+     "vf": "2026-11-30T00:00:00-05:00",
+     "vt": "2026-12-03T23:59:59-05:00"
+    },
+    {
+     "id": 9000164369652,
+     "n": "Smoked Bone-in Half Hams",
+     "b": "Schneiders",
+     "p": 3.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/ham_smoked_bone-in2.jpg",
+     "vf": "2026-11-30T00:00:00-05:00",
+     "vt": "2026-12-03T23:59:59-05:00"
+    },
+    {
+     "id": 9002127581998,
+     "n": "Polish Sausage, 375g",
+     "b": "Springer's",
+     "p": 3.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/polish-sausage-1795793801.jpg",
+     "vf": "2026-11-30T00:00:00-05:00",
+     "vt": "2026-12-03T23:59:59-05:00"
+    },
+    {
+     "id": 9002881365190,
+     "n": "Boneless Beef Blade Steak, Aged to Perfection",
+     "b": "Cut From Canada AA",
+     "p": 9.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/boneless-br-beef-blade-steak-1647965067.jpg",
+     "vf": "2026-11-30T00:00:00-05:00",
+     "vt": "2026-12-03T23:59:59-05:00"
     },
     {
      "id": 9004155110012,

@@ -1,7 +1,7 @@
 {
  "week": "2026-11-26",
- "generated": "2026-11-29T18:42:21.952Z",
- "deals": 4358,
+ "generated": "2026-11-30T23:25:07.864Z",
+ "deals": 4218,
  "flyers": 29,
  "lines": [
   {
@@ -60,12 +60,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "Shoppers Drug Mart",
-     "n": "GRADE \"A\" LARGE WHITE EGGS",
-     "p": 3.49,
-     "u": "/ea, saturday, november 28 & sunday, november 29 only!"
-    },
-    {
      "m": "Metro",
      "n": "LIFE SMART EGG WHITES",
      "p": 4.99,
@@ -74,6 +68,12 @@
     {
      "m": "No Frills",
      "n": "GRAY RIDGE or PRESTIGE GRADE A LARGE WHITE EGGS, 18's",
+     "p": 4.99,
+     "u": ""
+    },
+    {
+     "m": "Sobeys",
+     "n": "Eggs2go! Hard Boiled Eggs",
      "p": 4.99,
      "u": ""
     }
@@ -91,14 +91,14 @@
      "u": "/ea"
     },
     {
-     "m": "Wholesale Club and Club Entrepôt",
-     "n": "ULTRAFILTERED MILK, 1 L",
+     "m": "FreshCo",
+     "n": "Tropicana Orange Juice 1.36 L or Natrel Fine Filtered Milk Skim, 1% or 2%, 2 L - FreshCo Scene+",
      "p": 3.99,
      "u": ""
     },
     {
-     "m": "FreshCo",
-     "n": "Tropicana Orange Juice 1.36 L or Natrel Fine Filtered Milk Skim, 1% or 2%, 2 L - FreshCo Scene+",
+     "m": "Wholesale Club and Club Entrepôt",
+     "n": "ULTRAFILTERED MILK, 1 L",
      "p": 3.99,
      "u": ""
     }
@@ -122,10 +122,10 @@
      "u": ""
     },
     {
-     "m": "Food Basics",
-     "n": "SELECTION BUTTER",
+     "m": "Shoppers Drug Mart",
+     "n": "WALKER'S ALL-BUTTER MINI FESTIVE SHORTBREAD TREES (125g), CELLA'S CHOCOLATE CHERRIES (141g) or PC FUDGE (200g)",
      "p": 3.99,
-     "u": "/ea"
+     "u": ""
     }
    ]
   },
@@ -141,15 +141,15 @@
      "u": "/ea"
     },
     {
-     "m": "Shoppers Drug Mart",
-     "n": "WONDER WHITE or WHOLE WHEAT BREAD 675g",
-     "p": 2.49,
-     "u": "/ea saturday, november 28 & sunday, november 29 only!"
-    },
-    {
      "m": "Sobeys",
      "n": "COMPLIMENTS White or Whole Wheat Bread",
      "p": 2.49,
+     "u": ""
+    },
+    {
+     "m": "Wholesale Club and Club Entrepôt",
+     "n": "BREAD, 675 G",
+     "p": 2.5,
      "u": ""
     }
    ]
