@@ -1,80 +1,10 @@
 {
- "scanned": "2026-11-30T23:25:06.096Z",
+ "scanned": "2026-12-02T08:00:14.223Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
-    {
-     "id": 9002661946946,
-     "n": "Juicy Jumbos, All Beef, 375g",
-     "b": "Schneiders",
-     "p": 3.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/juicy-jumbos-1787925391.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-01T23:59:59-05:00"
-    },
-    {
-     "id": 9003292063941,
-     "n": "AAA Beef, Aged to Perfection",
-     "b": "Cut From Canada AAA",
-     "p": 26.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/beef_tenderloin_steak6.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-01T23:59:59-05:00"
-    },
-    {
-     "id": 9003274278890,
-     "n": "Lean Ground Pork, Lococo's Own",
-     "b": "Ontario's Finest",
-     "p": 2.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/pork_ground2.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-01T23:59:59-05:00"
-    },
-    {
-     "id": 9003750256144,
-     "n": "Boneless",
-     "b": "Ontario's Finest",
-     "p": 2.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/pork_chops_boneless.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-01T23:59:59-05:00"
-    },
-    {
-     "id": 9000171961744,
-     "n": "Large Green Winter Cabbage",
-     "b": "Ontario's Finest",
-     "p": 2.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/cabbage_green.jpg",
-     "vf": "2026-11-23T00:00:00-05:00",
-     "vt": "2026-12-01T23:59:59-05:00"
-    },
-    {
-     "id": 9002982350508,
-     "n": "Jumbo Honeydew",
-     "b": "",
-     "p": 4.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/jumbo-honeydew-1794937379.jpg",
-     "vf": "2026-11-18T00:00:00-05:00",
-     "vt": "2026-12-01T23:59:59-05:00"
-    },
-    {
-     "id": 9001869189100,
-     "n": "Raspberries, Clamshell, 6oz PACK",
-     "b": "",
-     "p": 1.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/raspberries-1637334858.jpeg",
-     "vf": "2026-11-18T00:00:00-05:00",
-     "vt": "2026-12-01T23:59:59-05:00"
-    },
     {
      "id": 9003870601730,
      "n": "AAA Whole Beef Brisket, Aged to Perfection,",
@@ -82,16 +12,6 @@
      "p": 5.99,
      "u": "lb",
      "img": "https://portal.lococos.ca/images/flyer/front/beef_brisket_whole.jpg",
-     "vf": "2026-11-30T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9001502228196,
-     "n": "Romaine Hearts, 3 PACK",
-     "b": "",
-     "p": 2.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/romaine_hearts2.jpg",
      "vf": "2026-11-30T00:00:00-05:00",
      "vt": "2026-12-03T23:59:59-05:00"
     },
@@ -123,16 +43,6 @@
      "u": "lb",
      "img": "https://portal.lococos.ca/images/flyer/front/boneless-br-beef-blade-steak-1647965067.jpg",
      "vf": "2026-11-30T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9004155110012,
-     "n": "Spring Mix, Washed & Ready, 1lb BAG",
-     "b": "",
-     "p": 4.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/spring_mix.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
      "vt": "2026-12-03T23:59:59-05:00"
     },
     {
@@ -216,6 +126,96 @@
      "vt": "2026-12-03T23:59:59-05:00"
     },
     {
+     "id": 9001335753003,
+     "n": "Royal Gala Apples",
+     "b": "Ontario's Finest",
+     "p": 0.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/apples_royal_gala2.jpg",
+     "vf": "2026-11-27T00:00:00-05:00",
+     "vt": "2026-12-03T23:59:59-05:00"
+    },
+    {
+     "id": 9002982350508,
+     "n": "Jumbo Honeydew",
+     "b": "",
+     "p": 4.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/jumbo-honeydew-1794937379.jpg",
+     "vf": "2026-11-18T00:00:00-05:00",
+     "vt": "2026-12-03T23:59:59-05:00"
+    },
+    {
+     "id": 9001869189100,
+     "n": "Raspberries, Clamshell, 6oz PACK",
+     "b": "",
+     "p": 1.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/raspberries-1637334858.jpeg",
+     "vf": "2026-11-18T00:00:00-05:00",
+     "vt": "2026-12-03T23:59:59-05:00"
+    },
+    {
+     "id": 9004256454327,
+     "n": "Inside Round Roast, Aged to Perfection",
+     "b": "Cut From Canada AA",
+     "p": 7.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/inside_round_roast.jpg",
+     "vf": "2026-12-02T00:00:00-05:00",
+     "vt": "2026-12-06T23:59:59-05:00"
+    },
+    {
+     "id": 9002306634163,
+     "n": "Breaded Pork Cutlets",
+     "b": "Ontario's Finest",
+     "p": 5.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/pork_cutlets_breaded2.jpg",
+     "vf": "2026-12-02T00:00:00-05:00",
+     "vt": "2026-12-06T23:59:59-05:00"
+    },
+    {
+     "id": 9003038790249,
+     "n": "Chicken Drumsticks",
+     "b": "Ontario's Finest",
+     "p": 2.49,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/chicken_drumsticks2.jpg",
+     "vf": "2026-12-02T00:00:00-05:00",
+     "vt": "2026-12-06T23:59:59-05:00"
+    },
+    {
+     "id": 9000569869070,
+     "n": "Pork Side Ribs",
+     "b": "Ontario's Finest",
+     "p": 3.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/pork_side_ribs.jpg",
+     "vf": "2026-12-02T00:00:00-05:00",
+     "vt": "2026-12-06T23:59:59-05:00"
+    },
+    {
+     "id": 9001502228196,
+     "n": "Romaine Hearts, 3 PACK",
+     "b": "",
+     "p": 2.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/romaine_hearts2.jpg",
+     "vf": "2026-11-30T00:00:00-05:00",
+     "vt": "2026-12-06T23:59:59-05:00"
+    },
+    {
+     "id": 9004155110012,
+     "n": "Spring Mix, Washed & Ready, 1lb BAG",
+     "b": "",
+     "p": 4.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/spring_mix.jpg",
+     "vf": "2026-11-27T00:00:00-05:00",
+     "vt": "2026-12-06T23:59:59-05:00"
+    },
+    {
      "id": 9001562699857,
      "n": "Apple Cider, Bennett's, 2L",
      "b": "Ontario's Finest",
@@ -223,7 +223,7 @@
      "u": "",
      "img": "https://portal.lococos.ca/images/flyer/front/apple-cider-1767887155.jpg",
      "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
+     "vt": "2026-12-06T23:59:59-05:00"
     },
     {
      "id": 9002580461244,
@@ -233,17 +233,7 @@
      "u": "ea",
      "img": "https://portal.lococos.ca/images/flyer/front/cucumber_seedless2.jpg",
      "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9001335753003,
-     "n": "Royal Gala Apples",
-     "b": "Ontario's Finest",
-     "p": 0.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/apples_royal_gala2.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
+     "vt": "2026-12-06T23:59:59-05:00"
     }
    ]
   }

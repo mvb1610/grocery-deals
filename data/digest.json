@@ -1,8 +1,8 @@
 {
  "week": "2026-11-26",
- "generated": "2026-11-30T23:25:07.864Z",
- "deals": 4218,
- "flyers": 29,
+ "generated": "2026-12-02T08:00:16.685Z",
+ "deals": 5961,
+ "flyers": 35,
  "lines": [
   {
    "q": "chicken breast",
@@ -16,15 +16,15 @@
      "u": ""
     },
     {
-     "m": "No Frills",
+     "m": "Real Canadian Superstore",
      "n": "CHICKEN BREAST",
      "p": 4.88,
      "u": "/lb"
     },
     {
-     "m": "Commisso's Fresh Foods",
-     "n": "Fresh Ontario Poultry Split No Back Chicken Breast",
-     "p": 4.99,
+     "m": "No Frills",
+     "n": "CHICKEN BREAST",
+     "p": 4.88,
      "u": "/lb"
     }
    ]
@@ -41,16 +41,16 @@
      "u": ""
     },
     {
-     "m": "Farm Boy",
-     "n": "Blue Ribbon Lean Ground Beef",
-     "p": 5.45,
-     "u": "/pkg"
+     "m": "Sobeys",
+     "n": "Fresh Lean Ground Beef",
+     "p": 5.44,
+     "u": "/lb"
     },
     {
-     "m": "Walmart",
-     "n": "Our Promise lean ground beef",
-     "p": 5.98,
-     "u": ""
+     "m": "Food Basics",
+     "n": "LEAN GROUND BEEF FAMILY PACK",
+     "p": 5.46,
+     "u": "/lb"
     }
    ]
   },
@@ -60,21 +60,21 @@
    "hit": false,
    "deals": [
     {
-     "m": "Metro",
-     "n": "LIFE SMART EGG WHITES",
-     "p": 4.99,
-     "u": "/ea"
+     "m": "Sobeys",
+     "n": "Eggs2Go!",
+     "p": 2.49,
+     "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "GRAY RIDGE or PRESTIGE GRADE A LARGE WHITE EGGS, 18's",
-     "p": 4.99,
+     "m": "Real Canadian Superstore",
+     "n": "GRAY RIDGE OR PRESTIGE GRADE A LARGE EGGS",
+     "p": 4.44,
      "u": ""
     },
     {
      "m": "Sobeys",
-     "n": "Eggs2go! Hard Boiled Eggs",
-     "p": 4.99,
+     "n": "BURNBRAE FARMS or GRAY RIDGE Large Eggs",
+     "p": 4.44,
      "u": ""
     }
    ]
@@ -85,10 +85,10 @@
    "hit": false,
    "deals": [
     {
-     "m": "Farm Boy",
-     "n": "Neilson Milk",
-     "p": 2.79,
-     "u": "/ea"
+     "m": "Wholesale Club and Club Entrepôt",
+     "n": "ULTRAFILTERED MILK, 1 L",
+     "p": 3.99,
+     "u": ""
     },
     {
      "m": "FreshCo",
@@ -97,9 +97,9 @@
      "u": ""
     },
     {
-     "m": "Wholesale Club and Club Entrepôt",
-     "n": "ULTRAFILTERED MILK, 1 L",
-     "p": 3.99,
+     "m": "No Frills",
+     "n": "LACTANTIA PURFILTRE MILK, 2 L",
+     "p": 4.99,
      "u": ""
     }
    ]
@@ -110,21 +110,21 @@
    "hit": false,
    "deals": [
     {
+     "m": "Giant Tiger",
+     "n": "Idahoan Butter and Herb Mashed Potatoes",
+     "p": 1,
+     "u": "/ea"
+    },
+    {
      "m": "Food Basics",
-     "n": "BUTTERBALL WHOLE TURKEY",
-     "p": 1.89,
+     "n": "GLORIA TEA 20'S CREMICA BUTTER SHORTBREAD OR RUF VANILLA SUGAR 80 - 170 G",
+     "p": 1.29,
      "u": ""
     },
     {
-     "m": "Shoppers Drug Mart",
-     "n": "WALKER'S ALL-BUTTER SHORTBREAD (150g) or LOACKER WAFERS (175g)",
-     "p": 3.29,
-     "u": ""
-    },
-    {
-     "m": "Shoppers Drug Mart",
-     "n": "WALKER'S ALL-BUTTER MINI FESTIVE SHORTBREAD TREES (125g), CELLA'S CHOCOLATE CHERRIES (141g) or PC FUDGE (200g)",
-     "p": 3.99,
+     "m": "Food Basics",
+     "n": "GLORIA TEA OR CREMICA BUTTER SHORTBREAD OR RUF VANILLA SUGAR",
+     "p": 1.29,
      "u": ""
     }
    ]
@@ -147,9 +147,9 @@
      "u": ""
     },
     {
-     "m": "Wholesale Club and Club Entrepôt",
-     "n": "BREAD, 675 G",
-     "p": 2.5,
+     "m": "Foodland",
+     "n": "French or Italian Bread",
+     "p": 2.49,
      "u": ""
     }
    ]
@@ -161,21 +161,21 @@
    "deals": [
     {
      "m": "Giant Tiger",
-     "n": "1 lb Steam & Go mini potatoes",
-     "p": 0.77,
+     "n": "Idahoan Mashed Potatoes mix",
+     "p": 1,
      "u": ""
     },
     {
-     "m": "Food Basics",
-     "n": "RUSSET PEI POTATOES OR GOURMET MINI YELLOW POTATOES OR CARROTS OR YELLOW ONIONS",
-     "p": 0.99,
+     "m": "Giant Tiger",
+     "n": "Idahoan Butter and Herb Mashed Potatoes",
+     "p": 1,
      "u": "/ea"
     },
     {
-     "m": "Food Basics",
-     "n": "RUSSET PEI POTATOES OR GOURMET MINI YELLOW POTATOES, CARROTS OR YELLOW ONIONS",
-     "p": 0.99,
-     "u": "/ea"
+     "m": "Sobeys",
+     "n": "Twice Baked Potatoes Value Size",
+     "p": 1,
+     "u": ""
     }
    ]
   },
@@ -197,9 +197,9 @@
      "u": ""
     },
     {
-     "m": "FreshCo",
-     "n": "Ambrosia or Red Delicious Apples Product of Ontario Extra Fancy Grade 3.95/kg",
-     "p": 1.79,
+     "m": "Farm Boy",
+     "n": "Cortland, Empire, or McIntosh Apples",
+     "p": 1.29,
      "u": "/lb"
     }
    ]
