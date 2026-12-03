@@ -1,8 +1,8 @@
 {
- "week": "2026-11-26",
- "generated": "2026-12-02T08:00:16.685Z",
- "deals": 5961,
- "flyers": 35,
+ "week": "2026-12-03",
+ "generated": "2026-12-03T12:38:35.902Z",
+ "deals": 4840,
+ "flyers": 28,
  "lines": [
   {
    "q": "chicken breast",
@@ -10,20 +10,20 @@
    "hit": false,
    "deals": [
     {
-     "m": "Commisso's Fresh Foods",
-     "n": "Fresh Ontario Poultry Whole Back Attached Chicken Breast",
+     "m": "Metro",
+     "n": "FRESH SPLIT CHICKEN BREAST",
      "p": 2.99,
-     "u": ""
-    },
-    {
-     "m": "Real Canadian Superstore",
-     "n": "CHICKEN BREAST",
-     "p": 4.88,
      "u": "/lb"
     },
     {
-     "m": "No Frills",
-     "n": "CHICKEN BREAST",
+     "m": "Metro",
+     "n": "MAPLE LODGE CHICKEN BREAST",
+     "p": 3.49,
+     "u": ""
+    },
+    {
+     "m": "Zehrs",
+     "n": "CHICKEN BREASTS",
      "p": 4.88,
      "u": "/lb"
     }
@@ -35,12 +35,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "FreshCo",
-     "n": "Our Promise Grass Fed Halal Medium Ground Beef 450 g - FreshCo Scene+",
-     "p": 4.99,
-     "u": ""
-    },
-    {
      "m": "Sobeys",
      "n": "Fresh Lean Ground Beef",
      "p": 5.44,
@@ -51,6 +45,12 @@
      "n": "LEAN GROUND BEEF FAMILY PACK",
      "p": 5.46,
      "u": "/lb"
+    },
+    {
+     "m": "Big Red Markets",
+     "n": "FRESH GROUND TRIPLE MIX BEEF, PORK, VEAL",
+     "p": 5.99,
+     "u": ""
     }
    ]
   },
@@ -66,15 +66,15 @@
      "u": ""
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "GRAY RIDGE OR PRESTIGE GRADE A LARGE EGGS",
-     "p": 4.44,
-     "u": ""
+     "m": "Shoppers Drug Mart",
+     "n": "GRADE \"A\" LARGE WHITE EGGS",
+     "p": 3.49,
+     "u": "/ea saturday, december 5 & sunday, december 6 only!"
     },
     {
-     "m": "Sobeys",
-     "n": "BURNBRAE FARMS or GRAY RIDGE Large Eggs",
-     "p": 4.44,
+     "m": "Commisso's Fresh Foods",
+     "n": "Gold Egg Free Run Egg Whites",
+     "p": 3.99,
      "u": ""
     }
    ]
@@ -85,15 +85,9 @@
    "hit": false,
    "deals": [
     {
-     "m": "Wholesale Club and Club Entrepôt",
-     "n": "ULTRAFILTERED MILK, 1 L",
-     "p": 3.99,
-     "u": ""
-    },
-    {
-     "m": "FreshCo",
-     "n": "Tropicana Orange Juice 1.36 L or Natrel Fine Filtered Milk Skim, 1% or 2%, 2 L - FreshCo Scene+",
-     "p": 3.99,
+     "m": "Shoppers Drug Mart",
+     "n": "BURNBRAE NATUREGG OMEGA 3, LARGE BROWN EGGS (1 Dozen) or NEILSON ULTRAFILTERED MILK (1L)",
+     "p": 4.59,
      "u": ""
     },
     {
@@ -101,6 +95,12 @@
      "n": "LACTANTIA PURFILTRE MILK, 2 L",
      "p": 4.99,
      "u": ""
+    },
+    {
+     "m": "Metro",
+     "n": "LACTANTIA MILK",
+     "p": 4.99,
+     "u": "/ea"
     }
    ]
   },
@@ -135,15 +135,15 @@
    "hit": false,
    "deals": [
     {
-     "m": "Metro",
-     "n": "VILLAGGIO ITALIAN STYLE BREADS",
-     "p": 2.44,
-     "u": "/ea"
+     "m": "A1 Cash + Carry",
+     "n": "BREAD BASKET STAINLESS STEEL",
+     "p": 2,
+     "u": ""
     },
     {
-     "m": "Sobeys",
-     "n": "COMPLIMENTS White or Whole Wheat Bread",
-     "p": 2.49,
+     "m": "Walmart",
+     "n": "Great Value sliced bread",
+     "p": 2.48,
      "u": ""
     },
     {
