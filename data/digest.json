@@ -1,8 +1,8 @@
 {
  "week": "2026-12-03",
- "generated": "2026-12-03T12:38:35.902Z",
- "deals": 4840,
- "flyers": 28,
+ "generated": "2026-12-04T19:04:44.124Z",
+ "deals": 4825,
+ "flyers": 27,
  "lines": [
   {
    "q": "chicken breast",
@@ -47,10 +47,10 @@
      "u": "/lb"
     },
     {
-     "m": "Big Red Markets",
-     "n": "FRESH GROUND TRIPLE MIX BEEF, PORK, VEAL",
+     "m": "Lococo's",
+     "n": "Lean Ground Beef, Made with 100% Canadian Beef",
      "p": 5.99,
-     "u": ""
+     "u": "/lb"
     }
    ]
   },
@@ -91,16 +91,16 @@
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "LACTANTIA PURFILTRE MILK, 2 L",
-     "p": 4.99,
-     "u": ""
-    },
-    {
      "m": "Metro",
      "n": "LACTANTIA MILK",
      "p": 4.99,
      "u": "/ea"
+    },
+    {
+     "m": "No Frills",
+     "n": "LACTANTIA PURFILTRE MILK, 2 L",
+     "p": 4.99,
+     "u": ""
     }
    ]
   },
@@ -185,12 +185,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "Lococo's",
-     "n": "Royal Gala Apples",
-     "p": 0.99,
-     "u": "/lb"
-    },
-    {
      "m": "Pupo's Food Market",
      "n": "AMBROSIA APPLES",
      "p": 1,
@@ -200,6 +194,12 @@
      "m": "Farm Boy",
      "n": "Cortland, Empire, or McIntosh Apples",
      "p": 1.29,
+     "u": "/lb"
+    },
+    {
+     "m": "Lococo's",
+     "n": "Honeycrisp Apples",
+     "p": 1.88,
      "u": "/lb"
     }
    ]

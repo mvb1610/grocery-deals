@@ -1,160 +1,10 @@
 {
- "scanned": "2026-12-03T12:38:34.003Z",
+ "scanned": "2026-12-04T19:04:42.066Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
-    {
-     "id": 9003870601730,
-     "n": "AAA Whole Beef Brisket, Aged to Perfection,",
-     "b": "Cut From Canada AAA",
-     "p": 5.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/beef_brisket_whole.jpg",
-     "vf": "2026-11-30T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9000164369652,
-     "n": "Smoked Bone-in Half Hams",
-     "b": "Schneiders",
-     "p": 3.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/ham_smoked_bone-in2.jpg",
-     "vf": "2026-11-30T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9002127581998,
-     "n": "Polish Sausage, 375g",
-     "b": "Springer's",
-     "p": 3.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/polish-sausage-1795793801.jpg",
-     "vf": "2026-11-30T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9002881365190,
-     "n": "Boneless Beef Blade Steak, Aged to Perfection",
-     "b": "Cut From Canada AA",
-     "p": 9.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/boneless-br-beef-blade-steak-1647965067.jpg",
-     "vf": "2026-11-30T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9000260118991,
-     "n": "Grated Parmesan or Mozzarella Ball, 200g or 340g",
-     "b": "Tre Stelle",
-     "p": 5.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/grated-parmesan-or-mozzarella-ball-1795708331.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9004197091686,
-     "n": "Perogies, Select Varieties, 454-500g",
-     "b": "Pelmen",
-     "p": 4.77,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/perogies-1795707042.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9003718732916,
-     "n": "Paper Towels, 6 = 12",
-     "b": "Bounty",
-     "p": 14.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/paper-towels-1773930070.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9000352610242,
-     "n": "Broccoli Florets, Frozen, 2Kg BAG",
-     "b": "",
-     "p": 8.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/broccoli_florets3.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9000867941649,
-     "n": "Apple Cider Vinegar, 946mL",
-     "b": "Bragg's",
-     "p": 7.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/bragg_apple_cider_vinegar.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9000775115171,
-     "n": "Lemon or Lime Juice, 946mL",
-     "b": "Monterey",
-     "p": 1.88,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/lemon-or-lime-juice-1786027533.jpeg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9002656876285,
-     "n": "White Vinegar, 4L",
-     "b": "Monterey",
-     "p": 2.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/white-vinegar-1692030247.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9002269526888,
-     "n": "Jumbo Iceberg Lettuce",
-     "b": "",
-     "p": 1.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/iceberg_lettuce.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9001335753003,
-     "n": "Royal Gala Apples",
-     "b": "Ontario's Finest",
-     "p": 0.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/apples_royal_gala2.jpg",
-     "vf": "2026-11-27T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9002982350508,
-     "n": "Jumbo Honeydew",
-     "b": "",
-     "p": 4.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/jumbo-honeydew-1794937379.jpg",
-     "vf": "2026-11-18T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
-    {
-     "id": 9001869189100,
-     "n": "Raspberries, Clamshell, 6oz PACK",
-     "b": "",
-     "p": 1.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/raspberries-1637334858.jpeg",
-     "vf": "2026-11-18T00:00:00-05:00",
-     "vt": "2026-12-03T23:59:59-05:00"
-    },
     {
      "id": 9004256454327,
      "n": "Inside Round Roast, Aged to Perfection",
@@ -234,6 +84,186 @@
      "img": "https://portal.lococos.ca/images/flyer/front/cucumber_seedless2.jpg",
      "vf": "2026-11-27T00:00:00-05:00",
      "vt": "2026-12-06T23:59:59-05:00"
+    },
+    {
+     "id": 9001869189100,
+     "n": "Raspberries, Clamshell, 6oz PACK",
+     "b": "",
+     "p": 1.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/raspberries-1637334858.jpeg",
+     "vf": "2026-11-18T00:00:00-05:00",
+     "vt": "2026-12-06T23:59:59-05:00"
+    },
+    {
+     "id": 9000680260487,
+     "n": "Hickory Smoked Bacon, Thick Cut, 375g",
+     "b": "Schneiders",
+     "p": 3.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/hickory-smoked-bacon-1717775955.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-08T23:59:59-05:00"
+    },
+    {
+     "id": 9001540364200,
+     "n": "Popcorn Chicken, Frozen, 800g BOX",
+     "b": "Watson Ridge",
+     "p": 6.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/popcorn-chicken-1740503530.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-08T23:59:59-05:00"
+    },
+    {
+     "id": 9002378813573,
+     "n": "AAA Sirloin Tip Steak, Aged to Perfection",
+     "b": "Cut From Canada AAA",
+     "p": 9.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/aaa-sirloin-tip-steak-1646927843.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-08T23:59:59-05:00"
+    },
+    {
+     "id": 9000657991898,
+     "n": "Cheese, Havarti, Cheddar, Gouda, 200g",
+     "b": "Castello",
+     "p": 5.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/cheese-1796318813.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9001368056228,
+     "n": "Broccoli Crowns",
+     "b": "",
+     "p": 2.49,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/broccoli_crown.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9001379763848,
+     "n": "Apple Crumble, Key Lime, or Pumpkin Pie, Chudleigh's, 800g-1Kg",
+     "b": "Ontario's Finest",
+     "p": 10.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/apple-crumble-key-lime-or-pumpkin-pie-1791477042.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9003302362130,
+     "n": "Fajita Blend, 2Kg BAG",
+     "b": "Frozen",
+     "p": 6.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/fajita_blend.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9001619448443,
+     "n": "Four Way Mixed Vegetables, 1Kg BAG",
+     "b": "Frozen",
+     "p": 3.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/peas_corn_mixed_vegg.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9000701978888,
+     "n": "Dips or Hummus, Assorted Varieties",
+     "b": "Summer Fresh",
+     "p": 3.29,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/dips-or-hummus-1724339230.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9003815976944,
+     "n": "Peanut Butter, Smooth, 1Kg",
+     "b": "Planters",
+     "p": 5.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/peanut-butter-1698334066.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9000122727401,
+     "n": "Strawberry Jam, 500g",
+     "b": "Dora",
+     "p": 3.77,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/strawberry-jam-1698328296.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9002257117637,
+     "n": "Pretzel Crisps, Select Varieties, 200g",
+     "b": "Snack Factory",
+     "p": 3.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/pretzel-crisps-1687457310.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9004167699683,
+     "n": "Large Avocados",
+     "b": "",
+     "p": 1.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/avocados2.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9003016994646,
+     "n": "Red Delicious Apples",
+     "b": "",
+     "p": 1.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/apples_red_delicious.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9001099100175,
+     "n": "Zucchini",
+     "b": "",
+     "p": 1.49,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/zucchini_squash.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9002906558321,
+     "n": "Honeycrisp Apples",
+     "b": "Ontario's Finest",
+     "p": 1.88,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/apples_honey_crisp2.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9003644291211,
+     "n": "Lean Ground Beef, Made with 100% Canadian Beef",
+     "b": "Lococo's Own",
+     "p": 5.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/beef_ground_sirloin.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
+     "vt": "2026-12-10T23:59:59-05:00"
     }
    ]
   }
