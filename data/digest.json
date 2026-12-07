@@ -1,7 +1,7 @@
 {
  "week": "2026-12-03",
- "generated": "2026-12-06T18:44:03.964Z",
- "deals": 4815,
+ "generated": "2026-12-07T23:50:36.842Z",
+ "deals": 4801,
  "flyers": 27,
  "lines": [
   {
@@ -22,8 +22,8 @@
      "u": ""
     },
     {
-     "m": "Zehrs",
-     "n": "CHICKEN BREASTS",
+     "m": "Real Canadian Superstore",
+     "n": "CHICKEN BREAST",
      "p": 4.88,
      "u": "/lb"
     }
@@ -66,15 +66,15 @@
      "u": ""
     },
     {
-     "m": "Shoppers Drug Mart",
-     "n": "GRADE \"A\" LARGE WHITE EGGS",
-     "p": 3.49,
-     "u": "/ea saturday, december 5 & sunday, december 6 only!"
-    },
-    {
      "m": "Commisso's Fresh Foods",
      "n": "Gold Egg Free Run Egg Whites",
      "p": 3.99,
+     "u": ""
+    },
+    {
+     "m": "Real Canadian Superstore",
+     "n": "GRAY RIDGE OR PRESTIGE GRADE A LARGE EGGS",
+     "p": 4.44,
      "u": ""
     }
    ]
