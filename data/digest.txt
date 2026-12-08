@@ -1,12 +1,12 @@
-Niagara grocery deals, week of Thu, Dec 3: 4801 deals from 27 flyers.
+Niagara grocery deals, week of Thu, Dec 3: 4781 deals from 27 flyers.
 
 chicken breast: $2.99/lb at Metro (FRESH SPLIT CHICKEN BREAST); $3.49 at Metro (MAPLE LODGE CHICKEN BREAST); $4.88/lb at Real Canadian Superstore (CHICKEN BREAST)
 ground beef: $5.44/lb at Sobeys (Fresh Lean Ground Beef); $5.46/lb at Food Basics (LEAN GROUND BEEF FAMILY PACK); $5.99/lb at Lococo's (Lean Ground Beef, Made with 100% Canadia)
-eggs: $2.49 at Sobeys (Eggs2Go!); $3.99 at Commisso's Fresh Foods (Gold Egg Free Run Egg Whites); $4.44 at Real Canadian Superstore (GRAY RIDGE OR PRESTIGE GRADE A LARGE EGG)
+eggs: $2.49 at Sobeys (Eggs2Go!); $3.99 at Commisso's Fresh Foods (Gold Egg Free Run Egg Whites); $4.44 at Sobeys (BURNBRAE FARMS or GRAY RIDGE Large Eggs)
 milk: $4.59 at Shoppers Drug Mart (BURNBRAE NATUREGG OMEGA 3, LARGE BROWN E); $4.99/ea at Metro (LACTANTIA MILK); $4.99 at No Frills (LACTANTIA PURFILTRE MILK, 2 L)
-butter: $1.00/ea at Giant Tiger (Idahoan Butter and Herb Mashed Potatoes); $1.29 at Food Basics (GLORIA TEA 20'S CREMICA BUTTER SHORTBREA); $1.29 at Food Basics (GLORIA TEA OR CREMICA BUTTER SHORTBREAD )
+butter: $1.29 at Food Basics (GLORIA TEA 20'S CREMICA BUTTER SHORTBREA); $1.29 at Food Basics (GLORIA TEA OR CREMICA BUTTER SHORTBREAD ); $2.99 at Commisso's Fresh Foods (Edam Cheese or Butter Cheese)
 bread: $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL); $2.48 at Walmart (Great Value sliced bread); $2.49 at Foodland (French or Italian Bread)
-potatoes: $1.00 at Giant Tiger (Idahoan Mashed Potatoes mix); $1.00/ea at Giant Tiger (Idahoan Butter and Herb Mashed Potatoes); $1.00 at Sobeys (Twice Baked Potatoes Value Size)
+potatoes: $0.97 at Giant Tiger (5 lb russet potatoes); $1.00 at Sobeys (Twice Baked Potatoes Value Size); $1.99 at Real Canadian Superstore (FARMER'S MARKET™ RUSSET POTATOES, 10 LB)
 apples: $1.00 at Pupo's Food Market (AMBROSIA APPLES); $1.29/lb at Farm Boy (Cortland, Empire, or McIntosh Apples); $1.88/lb at Lococo's (Honeycrisp Apples)
 
 Open the app: https://mvb1610.github.io/grocery-deals/

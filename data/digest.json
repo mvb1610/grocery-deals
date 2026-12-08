@@ -1,7 +1,7 @@
 {
  "week": "2026-12-03",
- "generated": "2026-12-07T23:50:36.842Z",
- "deals": 4801,
+ "generated": "2026-12-08T21:57:00.872Z",
+ "deals": 4781,
  "flyers": 27,
  "lines": [
   {
@@ -72,8 +72,8 @@
      "u": ""
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "GRAY RIDGE OR PRESTIGE GRADE A LARGE EGGS",
+     "m": "Sobeys",
+     "n": "BURNBRAE FARMS or GRAY RIDGE Large Eggs",
      "p": 4.44,
      "u": ""
     }
@@ -110,12 +110,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "Giant Tiger",
-     "n": "Idahoan Butter and Herb Mashed Potatoes",
-     "p": 1,
-     "u": "/ea"
-    },
-    {
      "m": "Food Basics",
      "n": "GLORIA TEA 20'S CREMICA BUTTER SHORTBREAD OR RUF VANILLA SUGAR 80 - 170 G",
      "p": 1.29,
@@ -125,6 +119,12 @@
      "m": "Food Basics",
      "n": "GLORIA TEA OR CREMICA BUTTER SHORTBREAD OR RUF VANILLA SUGAR",
      "p": 1.29,
+     "u": ""
+    },
+    {
+     "m": "Commisso's Fresh Foods",
+     "n": "Edam Cheese or Butter Cheese",
+     "p": 2.99,
      "u": ""
     }
    ]
@@ -161,20 +161,20 @@
    "deals": [
     {
      "m": "Giant Tiger",
-     "n": "Idahoan Mashed Potatoes mix",
-     "p": 1,
+     "n": "5 lb russet potatoes",
+     "p": 0.97,
      "u": ""
-    },
-    {
-     "m": "Giant Tiger",
-     "n": "Idahoan Butter and Herb Mashed Potatoes",
-     "p": 1,
-     "u": "/ea"
     },
     {
      "m": "Sobeys",
      "n": "Twice Baked Potatoes Value Size",
      "p": 1,
+     "u": ""
+    },
+    {
+     "m": "Real Canadian Superstore",
+     "n": "FARMER'S MARKET™ RUSSET POTATOES, 10 LB",
+     "p": 1.99,
      "u": ""
     }
    ]
