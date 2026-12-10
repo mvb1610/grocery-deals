@@ -1,40 +1,10 @@
 {
- "scanned": "2026-12-08T21:56:59.111Z",
+ "scanned": "2026-12-10T00:55:18.446Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
-    {
-     "id": 9000680260487,
-     "n": "Hickory Smoked Bacon, Thick Cut, 375g",
-     "b": "Schneiders",
-     "p": 3.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/hickory-smoked-bacon-1717775955.jpg",
-     "vf": "2026-12-04T00:00:00-05:00",
-     "vt": "2026-12-08T23:59:59-05:00"
-    },
-    {
-     "id": 9001540364200,
-     "n": "Popcorn Chicken, Frozen, 800g BOX",
-     "b": "Watson Ridge",
-     "p": 6.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/popcorn-chicken-1740503530.jpg",
-     "vf": "2026-12-04T00:00:00-05:00",
-     "vt": "2026-12-08T23:59:59-05:00"
-    },
-    {
-     "id": 9002378813573,
-     "n": "AAA Sirloin Tip Steak, Aged to Perfection",
-     "b": "Cut From Canada AAA",
-     "p": 9.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/aaa-sirloin-tip-steak-1646927843.jpg",
-     "vf": "2026-12-04T00:00:00-05:00",
-     "vt": "2026-12-08T23:59:59-05:00"
-    },
     {
      "id": 9002906558321,
      "n": "Honeycrisp Apples",
@@ -224,6 +194,66 @@
      "img": "https://portal.lococos.ca/images/flyer/front/beef_ground_sirloin.jpg",
      "vf": "2026-12-04T00:00:00-05:00",
      "vt": "2026-12-10T23:59:59-05:00"
+    },
+    {
+     "id": 9000852238802,
+     "n": "Fresh Atlantic",
+     "b": "",
+     "p": 11.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/salmon-fillets-1637694322.jpeg",
+     "vf": "2026-12-09T00:00:00-05:00",
+     "vt": "2026-12-11T23:59:59-05:00"
+    },
+    {
+     "id": 9001447679310,
+     "n": "Bone-in Chicken Breasts",
+     "b": "Ontario's Finest",
+     "p": 3.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/chicken_breast_bone-in.jpg",
+     "vf": "2026-12-09T00:00:00-05:00",
+     "vt": "2026-12-13T23:59:59-05:00"
+    },
+    {
+     "id": 9001184372425,
+     "n": "Pork Tenderloin",
+     "b": "Ontario's Finest",
+     "p": 3.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/pork-tenderloin-1642183767.jpg",
+     "vf": "2026-12-09T00:00:00-05:00",
+     "vt": "2026-12-13T23:59:59-05:00"
+    },
+    {
+     "id": 9003315222843,
+     "n": "Original Beef Pies, Frozen, 400g",
+     "b": "Schneiders",
+     "p": 4.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/meat-pies-1637937420.jpg",
+     "vf": "2026-12-09T00:00:00-05:00",
+     "vt": "2026-12-13T23:59:59-05:00"
+    },
+    {
+     "id": 9000476012667,
+     "n": "Wild Twist Apples",
+     "b": "",
+     "p": 2.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/wild-twist-apple-1708447707.jpg",
+     "vf": "2026-12-09T00:00:00-05:00",
+     "vt": "2026-12-15T23:59:59-05:00"
+    },
+    {
+     "id": 9003194296644,
+     "n": "Fuji Apples",
+     "b": "",
+     "p": 1.9,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/apples_fuji2.jpg",
+     "vf": "2026-12-09T00:00:00-05:00",
+     "vt": "2026-12-15T23:59:59-05:00"
     }
    ]
   }

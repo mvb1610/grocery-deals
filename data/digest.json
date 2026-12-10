@@ -1,8 +1,8 @@
 {
  "week": "2026-12-03",
- "generated": "2026-12-08T21:57:00.872Z",
- "deals": 4781,
- "flyers": 27,
+ "generated": "2026-12-10T00:55:20.808Z",
+ "deals": 6772,
+ "flyers": 35,
  "lines": [
   {
    "q": "chicken breast",
@@ -22,9 +22,9 @@
      "u": ""
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "CHICKEN BREAST",
-     "p": 4.88,
+     "m": "Lococo's",
+     "n": "Bone-in Chicken Breasts",
+     "p": 3.99,
      "u": "/lb"
     }
    ]
@@ -36,20 +36,20 @@
    "deals": [
     {
      "m": "Sobeys",
+     "n": "Fresh Regular Ground Beef",
+     "p": 4.99,
+     "u": "/lb"
+    },
+    {
+     "m": "Sobeys",
      "n": "Fresh Lean Ground Beef",
      "p": 5.44,
      "u": "/lb"
     },
     {
-     "m": "Food Basics",
-     "n": "LEAN GROUND BEEF FAMILY PACK",
-     "p": 5.46,
-     "u": "/lb"
-    },
-    {
-     "m": "Lococo's",
-     "n": "Lean Ground Beef, Made with 100% Canadian Beef",
-     "p": 5.99,
+     "m": "Foodland",
+     "n": "Family Size Lean Ground Beef",
+     "p": 5.88,
      "u": "/lb"
     }
    ]
@@ -110,21 +110,21 @@
    "hit": false,
    "deals": [
     {
-     "m": "Food Basics",
-     "n": "GLORIA TEA 20'S CREMICA BUTTER SHORTBREAD OR RUF VANILLA SUGAR 80 - 170 G",
-     "p": 1.29,
+     "m": "Zehrs",
+     "n": "PC® OR BUTTERBALL® TURKEYS",
+     "p": 1.99,
      "u": ""
     },
     {
-     "m": "Food Basics",
-     "n": "GLORIA TEA OR CREMICA BUTTER SHORTBREAD OR RUF VANILLA SUGAR",
-     "p": 1.29,
+     "m": "Your Independent Grocer",
+     "n": "PC® OR BUTTERBALL® TURKEY",
+     "p": 1.99,
      "u": ""
     },
     {
-     "m": "Commisso's Fresh Foods",
-     "n": "Edam Cheese or Butter Cheese",
-     "p": 2.99,
+     "m": "Sobeys",
+     "n": "BUTTERBALL Frozen Turkey",
+     "p": 2.77,
      "u": ""
     }
    ]
@@ -141,16 +141,16 @@
      "u": ""
     },
     {
-     "m": "Walmart",
-     "n": "Great Value sliced bread",
-     "p": 2.48,
-     "u": ""
-    },
-    {
      "m": "Foodland",
      "n": "French or Italian Bread",
      "p": 2.49,
      "u": ""
+    },
+    {
+     "m": "Real Canadian Superstore",
+     "n": "SURAJ NAAN BREADS, 500 G",
+     "p": 5,
+     "u": "/or $3.00 ea"
     }
    ]
   },
@@ -185,16 +185,16 @@
    "hit": false,
    "deals": [
     {
+     "m": "FreshCo",
+     "n": "Navel Oranges Product of USA or Red Prince Apples Product of Ontario, Canada Extra Fancy Grade 2.12/kg",
+     "p": 0.96,
+     "u": "/lb"
+    },
+    {
      "m": "Pupo's Food Market",
      "n": "AMBROSIA APPLES",
      "p": 1,
      "u": ""
-    },
-    {
-     "m": "Farm Boy",
-     "n": "Cortland, Empire, or McIntosh Apples",
-     "p": 1.29,
-     "u": "/lb"
     },
     {
      "m": "Lococo's",
