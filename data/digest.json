@@ -1,8 +1,8 @@
 {
- "week": "2026-12-03",
- "generated": "2026-12-10T00:55:20.808Z",
- "deals": 6772,
- "flyers": 35,
+ "week": "2026-12-10",
+ "generated": "2026-12-11T03:30:34.185Z",
+ "deals": 4785,
+ "flyers": 23,
  "lines": [
   {
    "q": "chicken breast",
@@ -10,21 +10,21 @@
    "hit": false,
    "deals": [
     {
-     "m": "Metro",
-     "n": "FRESH SPLIT CHICKEN BREAST",
-     "p": 2.99,
-     "u": "/lb"
-    },
-    {
-     "m": "Metro",
-     "n": "MAPLE LODGE CHICKEN BREAST",
-     "p": 3.49,
-     "u": ""
-    },
-    {
      "m": "Lococo's",
      "n": "Bone-in Chicken Breasts",
      "p": 3.99,
+     "u": "/lb"
+    },
+    {
+     "m": "No Frills",
+     "n": "CHICKEN BREAST",
+     "p": 4.44,
+     "u": "/lb"
+    },
+    {
+     "m": "Food Basics",
+     "n": "PRIME, MINA HALAL, FRESH FROM THE FARM OR ZABIHA HALAL FRESH BONELESS SKINLESS CHICKEN BREAST FAMILY PACK",
+     "p": 4.98,
      "u": "/lb"
     }
    ]
@@ -35,22 +35,22 @@
    "hit": false,
    "deals": [
     {
+     "m": "Metro",
+     "n": "LEAN GROUND BEEF VALUE PACK OR HALAL LEAN GROUND BEEF",
+     "p": 4.88,
+     "u": "/lb or ea"
+    },
+    {
      "m": "Sobeys",
      "n": "Fresh Regular Ground Beef",
      "p": 4.99,
      "u": "/lb"
     },
     {
-     "m": "Sobeys",
-     "n": "Fresh Lean Ground Beef",
-     "p": 5.44,
-     "u": "/lb"
-    },
-    {
-     "m": "Foodland",
-     "n": "Family Size Lean Ground Beef",
-     "p": 5.88,
-     "u": "/lb"
+     "m": "Pupo's Food Market",
+     "n": "PUPO'S PORK-BEEF-VEAL GROUND COMBINATION",
+     "p": 4.99,
+     "u": ""
     }
    ]
   },
@@ -60,10 +60,10 @@
    "hit": false,
    "deals": [
     {
-     "m": "Sobeys",
-     "n": "Eggs2Go!",
-     "p": 2.49,
-     "u": ""
+     "m": "Shoppers Drug Mart",
+     "n": "GRADE \"A\" LARGE WHITE EGGS",
+     "p": 3.49,
+     "u": "/ea"
     },
     {
      "m": "Commisso's Fresh Foods",
@@ -72,10 +72,10 @@
      "u": ""
     },
     {
-     "m": "Sobeys",
-     "n": "BURNBRAE FARMS or GRAY RIDGE Large Eggs",
-     "p": 4.44,
-     "u": ""
+     "m": "Farm Boy",
+     "n": "Burnbrae Farms Natures Best or Naturegg Simply Egg Whites",
+     "p": 4.99,
+     "u": "/pkg or ea"
     }
    ]
   },
@@ -85,21 +85,21 @@
    "hit": false,
    "deals": [
     {
-     "m": "Shoppers Drug Mart",
-     "n": "BURNBRAE NATUREGG OMEGA 3, LARGE BROWN EGGS (1 Dozen) or NEILSON ULTRAFILTERED MILK (1L)",
-     "p": 4.59,
+     "m": "No Frills",
+     "n": "NEILSON TRUSTASTE MICROFILTERED MILK 4 L or LACTOSE FREE MILK 2 L",
+     "p": 4.99,
      "u": ""
     },
     {
-     "m": "Metro",
-     "n": "LACTANTIA MILK",
-     "p": 4.99,
-     "u": "/ea"
+     "m": "Real Canadian Superstore",
+     "n": "BRITANNIA MILK RUSK, 550-560G",
+     "p": 5,
+     "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "LACTANTIA PURFILTRE MILK, 2 L",
-     "p": 4.99,
+     "m": "Real Canadian Superstore",
+     "n": "MILK 2 GO MILK, 6X200ML",
+     "p": 5.5,
      "u": ""
     }
    ]
@@ -110,6 +110,12 @@
    "hit": false,
    "deals": [
     {
+     "m": "Metro",
+     "n": "FROZEN BUTTERBALL OR GRADE A TURKEYS",
+     "p": 1.99,
+     "u": ""
+    },
+    {
      "m": "Zehrs",
      "n": "PC® OR BUTTERBALL® TURKEYS",
      "p": 1.99,
@@ -119,12 +125,6 @@
      "m": "Your Independent Grocer",
      "n": "PC® OR BUTTERBALL® TURKEY",
      "p": 1.99,
-     "u": ""
-    },
-    {
-     "m": "Sobeys",
-     "n": "BUTTERBALL Frozen Turkey",
-     "p": 2.77,
      "u": ""
     }
    ]
@@ -141,16 +141,16 @@
      "u": ""
     },
     {
-     "m": "Foodland",
-     "n": "French or Italian Bread",
-     "p": 2.49,
-     "u": ""
+     "m": "Real Canadian Superstore",
+     "n": "WONDER BREAD OR BUNS",
+     "p": 5,
+     "u": "/or $2.99 ea"
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "SURAJ NAAN BREADS, 500 G",
-     "p": 5,
-     "u": "/or $3.00 ea"
+     "m": "FreshCo",
+     "n": "Dempster's Hamburger or Hot Dog Buns 8 pk, Compliments Whole Grain Bread 600 g or Hostess Snack Cakes 202-231 g",
+     "p": 2.59,
+     "u": ""
     }
    ]
   },
@@ -166,16 +166,16 @@
      "u": ""
     },
     {
-     "m": "Sobeys",
-     "n": "Twice Baked Potatoes Value Size",
-     "p": 1,
+     "m": "FreshCo",
+     "n": "Betty Crocker Mashed Potatoes Homestyle 141-215 g",
+     "p": 2.25,
      "u": ""
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "FARMER'S MARKET™ RUSSET POTATOES, 10 LB",
-     "p": 1.99,
-     "u": ""
+     "m": "Farm Boy",
+     "n": "Red, Russet, or Yellow Potatoes",
+     "p": 2.99,
+     "u": "/bag"
     }
    ]
   },
@@ -192,7 +192,7 @@
     },
     {
      "m": "Pupo's Food Market",
-     "n": "AMBROSIA APPLES",
+     "n": "ROYAL GALA APPLES",
      "p": 1,
      "u": ""
     },

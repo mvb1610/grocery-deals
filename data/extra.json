@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-10T00:55:18.446Z",
+ "scanned": "2026-12-11T03:30:31.381Z",
  "stores": [
   {
    "m": "Lococo's",
@@ -32,16 +32,6 @@
      "p": 3.99,
      "u": "lb",
      "img": "https://portal.lococos.ca/images/flyer/front/pork_belly.jpg",
-     "vf": "2026-12-07T00:00:00-05:00",
-     "vt": "2026-12-10T23:59:59-05:00"
-    },
-    {
-     "id": 9003870601730,
-     "n": "AAA Whole Beef Brisket, Aged to Perfection,",
-     "b": "Cut From Canada AAA",
-     "p": 5.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/beef_brisket_whole.jpg",
      "vf": "2026-12-07T00:00:00-05:00",
      "vt": "2026-12-10T23:59:59-05:00"
     },
@@ -166,16 +156,6 @@
      "vt": "2026-12-10T23:59:59-05:00"
     },
     {
-     "id": 9001099100175,
-     "n": "Zucchini",
-     "b": "",
-     "p": 1.49,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/zucchini_squash.jpg",
-     "vf": "2026-12-04T00:00:00-05:00",
-     "vt": "2026-12-10T23:59:59-05:00"
-    },
-    {
      "id": 9002906558321,
      "n": "Honeycrisp Apples",
      "b": "Ontario's Finest",
@@ -236,6 +216,16 @@
      "vt": "2026-12-13T23:59:59-05:00"
     },
     {
+     "id": 9003870601730,
+     "n": "AAA Whole Beef Brisket, Aged to Perfection,",
+     "b": "Cut From Canada AAA",
+     "p": 5.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/beef_brisket_whole.jpg",
+     "vf": "2026-12-07T00:00:00-05:00",
+     "vt": "2026-12-13T23:59:59-05:00"
+    },
+    {
      "id": 9000476012667,
      "n": "Wild Twist Apples",
      "b": "",
@@ -246,13 +236,23 @@
      "vt": "2026-12-15T23:59:59-05:00"
     },
     {
-     "id": 9003194296644,
+     "id": 9003251554946,
      "n": "Fuji Apples",
      "b": "",
-     "p": 1.9,
+     "p": 1.99,
      "u": "lb",
      "img": "https://portal.lococos.ca/images/flyer/front/apples_fuji2.jpg",
      "vf": "2026-12-09T00:00:00-05:00",
+     "vt": "2026-12-15T23:59:59-05:00"
+    },
+    {
+     "id": 9001099100175,
+     "n": "Zucchini",
+     "b": "",
+     "p": 1.49,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/zucchini_squash.jpg",
+     "vf": "2026-12-04T00:00:00-05:00",
      "vt": "2026-12-15T23:59:59-05:00"
     }
    ]

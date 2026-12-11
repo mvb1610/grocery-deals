@@ -1,12 +1,12 @@
-Niagara grocery deals, week of Thu, Dec 3: 6772 deals from 35 flyers.
+Niagara grocery deals, week of Thu, Dec 10: 4785 deals from 23 flyers.
 
-chicken breast: $2.99/lb at Metro (FRESH SPLIT CHICKEN BREAST); $3.49 at Metro (MAPLE LODGE CHICKEN BREAST); $3.99/lb at Lococo's (Bone-in Chicken Breasts)
-ground beef: $4.99/lb at Sobeys (Fresh Regular Ground Beef); $5.44/lb at Sobeys (Fresh Lean Ground Beef); $5.88/lb at Foodland (Family Size Lean Ground Beef)
-eggs: $2.49 at Sobeys (Eggs2Go!); $3.99 at Commisso's Fresh Foods (Gold Egg Free Run Egg Whites); $4.44 at Sobeys (BURNBRAE FARMS or GRAY RIDGE Large Eggs)
-milk: $4.59 at Shoppers Drug Mart (BURNBRAE NATUREGG OMEGA 3, LARGE BROWN E); $4.99/ea at Metro (LACTANTIA MILK); $4.99 at No Frills (LACTANTIA PURFILTRE MILK, 2 L)
-butter: $1.99 at Zehrs (PC® OR BUTTERBALL® TURKEYS); $1.99 at Your Independent Grocer (PC® OR BUTTERBALL® TURKEY); $2.77 at Sobeys (BUTTERBALL Frozen Turkey)
-bread: $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL); $2.49 at Foodland (French or Italian Bread); $5.00/or $3.00 ea at Real Canadian Superstore (SURAJ NAAN BREADS, 500 G)
-potatoes: $0.97 at Giant Tiger (5 lb russet potatoes); $1.00 at Sobeys (Twice Baked Potatoes Value Size); $1.99 at Real Canadian Superstore (FARMER'S MARKET™ RUSSET POTATOES, 10 LB)
-apples: $0.96/lb at FreshCo (Navel Oranges Product of USA or Red Prin); $1.00 at Pupo's Food Market (AMBROSIA APPLES); $1.88/lb at Lococo's (Honeycrisp Apples)
+chicken breast: $3.99/lb at Lococo's (Bone-in Chicken Breasts); $4.44/lb at No Frills (CHICKEN BREAST); $4.98/lb at Food Basics (PRIME, MINA HALAL, FRESH FROM THE FARM O)
+ground beef: $4.88/lb or ea at Metro (LEAN GROUND BEEF VALUE PACK OR HALAL LEA); $4.99/lb at Sobeys (Fresh Regular Ground Beef); $4.99 at Pupo's Food Market (PUPO'S PORK-BEEF-VEAL GROUND COMBINATION)
+eggs: $3.49/ea at Shoppers Drug Mart (GRADE "A" LARGE WHITE EGGS); $3.99 at Commisso's Fresh Foods (Gold Egg Free Run Egg Whites); $4.99/pkg or ea at Farm Boy (Burnbrae Farms Natures Best or Naturegg )
+milk: $4.99 at No Frills (NEILSON TRUSTASTE MICROFILTERED MILK 4 L); $5.00 at Real Canadian Superstore (BRITANNIA MILK RUSK, 550-560G); $5.50 at Real Canadian Superstore (MILK 2 GO MILK, 6X200ML)
+butter: $1.99 at Metro (FROZEN BUTTERBALL OR GRADE A TURKEYS); $1.99 at Zehrs (PC® OR BUTTERBALL® TURKEYS); $1.99 at Your Independent Grocer (PC® OR BUTTERBALL® TURKEY)
+bread: $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL); $5.00/or $2.99 ea at Real Canadian Superstore (WONDER BREAD OR BUNS); $2.59 at FreshCo (Dempster's Hamburger or Hot Dog Buns 8 p)
+potatoes: $0.97 at Giant Tiger (5 lb russet potatoes); $2.25 at FreshCo (Betty Crocker Mashed Potatoes Homestyle ); $2.99/bag at Farm Boy (Red, Russet, or Yellow Potatoes)
+apples: $0.96/lb at FreshCo (Navel Oranges Product of USA or Red Prin); $1.00 at Pupo's Food Market (ROYAL GALA APPLES); $1.88/lb at Lococo's (Honeycrisp Apples)
 
 Open the app: https://mvb1610.github.io/grocery-deals/
