@@ -1,8 +1,8 @@
 {
  "week": "2026-12-10",
- "generated": "2026-12-11T03:30:34.185Z",
- "deals": 4785,
- "flyers": 23,
+ "generated": "2026-12-12T03:23:45.477Z",
+ "deals": 4828,
+ "flyers": 24,
  "lines": [
   {
    "q": "chicken breast",
@@ -66,9 +66,9 @@
      "u": "/ea"
     },
     {
-     "m": "Commisso's Fresh Foods",
-     "n": "Gold Egg Free Run Egg Whites",
-     "p": 3.99,
+     "m": "No Frills",
+     "n": "GRAY RIDGE OR PRESTIGE GRADE A LARGE WHITE EGGS, 18 PACK",
+     "p": 4.99,
      "u": ""
     },
     {
@@ -116,14 +116,14 @@
      "u": ""
     },
     {
-     "m": "Zehrs",
-     "n": "PC® OR BUTTERBALL® TURKEYS",
+     "m": "Your Independent Grocer",
+     "n": "PC® OR BUTTERBALL® TURKEY",
      "p": 1.99,
      "u": ""
     },
     {
-     "m": "Your Independent Grocer",
-     "n": "PC® OR BUTTERBALL® TURKEY",
+     "m": "Zehrs",
+     "n": "PC® OR BUTTERBALL® TURKEYS",
      "p": 1.99,
      "u": ""
     }
@@ -166,16 +166,16 @@
      "u": ""
     },
     {
+     "m": "Lococo's",
+     "n": "Potato Gnocchi, 500g",
+     "p": 1.44,
+     "u": ""
+    },
+    {
      "m": "FreshCo",
      "n": "Betty Crocker Mashed Potatoes Homestyle 141-215 g",
      "p": 2.25,
      "u": ""
-    },
-    {
-     "m": "Farm Boy",
-     "n": "Red, Russet, or Yellow Potatoes",
-     "p": 2.99,
-     "u": "/bag"
     }
    ]
   },
@@ -197,9 +197,9 @@
      "u": ""
     },
     {
-     "m": "Lococo's",
-     "n": "Honeycrisp Apples",
-     "p": 1.88,
+     "m": "Food Basics",
+     "n": "RED DELICIOUS APPLES",
+     "p": 1.99,
      "u": "/lb"
     }
    ]
