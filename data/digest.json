@@ -1,7 +1,7 @@
 {
  "week": "2026-12-10",
- "generated": "2026-12-12T03:23:45.477Z",
- "deals": 4828,
+ "generated": "2026-12-13T02:00:45.823Z",
+ "deals": 4827,
  "flyers": 24,
  "lines": [
   {
@@ -66,16 +66,16 @@
      "u": "/ea"
     },
     {
-     "m": "No Frills",
-     "n": "GRAY RIDGE OR PRESTIGE GRADE A LARGE WHITE EGGS, 18 PACK",
-     "p": 4.99,
-     "u": ""
-    },
-    {
      "m": "Farm Boy",
      "n": "Burnbrae Farms Natures Best or Naturegg Simply Egg Whites",
      "p": 4.99,
      "u": "/pkg or ea"
+    },
+    {
+     "m": "Sobeys",
+     "n": "COMPLIMENTS Cozy Coop Large White Eggs",
+     "p": 4.99,
+     "u": ""
     }
    ]
   },
