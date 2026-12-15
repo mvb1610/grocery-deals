@@ -1,60 +1,10 @@
 {
- "scanned": "2026-12-14T01:56:06.785Z",
+ "scanned": "2026-12-15T07:41:03.221Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
-    {
-     "id": 9003315222843,
-     "n": "Original Beef Pies, Frozen, 400g",
-     "b": "Schneiders",
-     "p": 4.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/meat-pies-1637937420.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-13T23:59:59-05:00"
-    },
-    {
-     "id": 9001447679310,
-     "n": "Bone-in Chicken Breasts",
-     "b": "Ontario's Finest",
-     "p": 3.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/chicken_breast_bone-in.jpg",
-     "vf": "2026-12-09T00:00:00-05:00",
-     "vt": "2026-12-13T23:59:59-05:00"
-    },
-    {
-     "id": 9001184372425,
-     "n": "Pork Tenderloin",
-     "b": "Ontario's Finest",
-     "p": 3.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/pork-tenderloin-1642183767.jpg",
-     "vf": "2026-12-09T00:00:00-05:00",
-     "vt": "2026-12-13T23:59:59-05:00"
-    },
-    {
-     "id": 9003315222843,
-     "n": "Original Beef Pies, Frozen, 400g",
-     "b": "Schneiders",
-     "p": 4.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/meat-pies-1637937420.jpg",
-     "vf": "2026-12-09T00:00:00-05:00",
-     "vt": "2026-12-13T23:59:59-05:00"
-    },
-    {
-     "id": 9003870601730,
-     "n": "AAA Whole Beef Brisket, Aged to Perfection,",
-     "b": "Cut From Canada AAA",
-     "p": 5.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/beef_brisket_whole.jpg",
-     "vf": "2026-12-07T00:00:00-05:00",
-     "vt": "2026-12-13T23:59:59-05:00"
-    },
     {
      "id": 9002702409262,
      "n": "Beef Smash Burger, Frozen, 907g",
@@ -104,6 +54,36 @@
      "img": "https://portal.lococos.ca/images/flyer/front/zucchini_squash.jpg",
      "vf": "2026-12-04T00:00:00-05:00",
      "vt": "2026-12-15T23:59:59-05:00"
+    },
+    {
+     "id": 9003992278520,
+     "n": "Pork Back Ribs",
+     "b": "Ontario's Finest",
+     "p": 4.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/pork_back_ribs.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-17T23:59:59-05:00"
+    },
+    {
+     "id": 9004256454327,
+     "n": "Inside Round Roast, Aged to Perfection",
+     "b": "Cut From Canada AA",
+     "p": 7.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/inside_round_roast.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-17T23:59:59-05:00"
+    },
+    {
+     "id": 9002269526888,
+     "n": "Jumbo Iceberg Lettuce",
+     "b": "",
+     "p": 1.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/iceberg_lettuce.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-17T23:59:59-05:00"
     },
     {
      "id": 9003647680732,
@@ -214,6 +194,46 @@
      "img": "https://portal.lococos.ca/images/flyer/front/boston_lettuce2.jpg",
      "vf": "2026-12-11T00:00:00-05:00",
      "vt": "2026-12-17T23:59:59-05:00"
+    },
+    {
+     "id": 9001724066835,
+     "n": "Romaine Hearts, PACK OF 3",
+     "b": "",
+     "p": 2.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/romaine_hearts2.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9000987791610,
+     "n": "Jumbo Cauliflower",
+     "b": "",
+     "p": 2.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/cauliflower.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9000495222484,
+     "n": "Brussels Sprouts",
+     "b": "",
+     "p": 2.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/brussels_sprouts3.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9000333157218,
+     "n": "Smoked Picnic Ham, Springer's",
+     "b": "Ontario's Finest",
+     "p": 3.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/ham_smoked_springers.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
     },
     {
      "id": 9002439441276,

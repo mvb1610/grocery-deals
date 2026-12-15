@@ -1,20 +1,14 @@
 {
  "week": "2026-12-10",
- "generated": "2026-12-14T01:56:08.828Z",
- "deals": 4807,
- "flyers": 24,
+ "generated": "2026-12-15T07:41:05.591Z",
+ "deals": 4720,
+ "flyers": 25,
  "lines": [
   {
    "q": "chicken breast",
    "max": null,
    "hit": false,
    "deals": [
-    {
-     "m": "Lococo's",
-     "n": "Bone-in Chicken Breasts",
-     "p": 3.99,
-     "u": "/lb"
-    },
     {
      "m": "No Frills",
      "n": "CHICKEN BREAST",
@@ -25,6 +19,12 @@
      "m": "Food Basics",
      "n": "PRIME, MINA HALAL, FRESH FROM THE FARM OR ZABIHA HALAL FRESH BONELESS SKINLESS CHICKEN BREAST FAMILY PACK",
      "p": 4.98,
+     "u": "/lb"
+    },
+    {
+     "m": "Sobeys",
+     "n": "COMPLIMENTS Fresh AIR-CHILLED Boneless Skinless Chicken Breasts",
+     "p": 5.99,
      "u": "/lb"
     }
    ]
@@ -60,9 +60,15 @@
    "hit": false,
    "deals": [
     {
-     "m": "Shoppers Drug Mart",
-     "n": "GRADE \"A\" LARGE WHITE EGGS",
-     "p": 3.49,
+     "m": "Sobeys",
+     "n": "COMPLIMENTS Cozy Coop Large White Eggs",
+     "p": 4.99,
+     "u": ""
+    },
+    {
+     "m": "Metro",
+     "n": "LIFE SMART NATURALIA EGG WHITES",
+     "p": 4.99,
      "u": "/ea"
     },
     {
@@ -70,12 +76,6 @@
      "n": "Burnbrae Farms Natures Best or Naturegg Simply Egg Whites",
      "p": 4.99,
      "u": "/pkg or ea"
-    },
-    {
-     "m": "Sobeys",
-     "n": "COMPLIMENTS Cozy Coop Large White Eggs",
-     "p": 4.99,
-     "u": ""
     }
    ]
   },
@@ -116,15 +116,15 @@
      "u": ""
     },
     {
-     "m": "Your Independent Grocer",
-     "n": "PC® OR BUTTERBALL® TURKEY",
-     "p": 1.99,
+     "m": "Sobeys",
+     "n": "BUTTERBALL Frozen Turkey",
+     "p": 2.77,
      "u": ""
     },
     {
-     "m": "Zehrs",
-     "n": "PC® OR BUTTERBALL® TURKEYS",
-     "p": 1.99,
+     "m": "Shoppers Drug Mart",
+     "n": "WALKER'S ALL-BUTTER SHORTBREAD (150g), LOACKER (175g) or VOORTMAN BAKERY (300g) WAFERS",
+     "p": 3.29,
      "u": ""
     }
    ]
@@ -160,12 +160,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "Giant Tiger",
-     "n": "5 lb russet potatoes",
-     "p": 0.97,
-     "u": ""
-    },
-    {
      "m": "Lococo's",
      "n": "Potato Gnocchi, 500g",
      "p": 1.44,
@@ -175,6 +169,12 @@
      "m": "FreshCo",
      "n": "Betty Crocker Mashed Potatoes Homestyle 141-215 g",
      "p": 2.25,
+     "u": ""
+    },
+    {
+     "m": "Commisso's Fresh Foods",
+     "n": "The Little Potato Company Assorted Mini Potatoes",
+     "p": 2.99,
      "u": ""
     }
    ]
