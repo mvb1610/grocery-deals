@@ -1,39 +1,19 @@
 {
- "scanned": "2026-12-16T04:45:35.724Z",
+ "scanned": "2026-12-16T19:55:52.652Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
     {
-     "id": 9002702409262,
-     "n": "Beef Smash Burger, Frozen, 907g",
-     "b": "Cardinal Roadhouse",
-     "p": 13.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/beef-smash-burger-1748357488.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-15T23:59:59-05:00"
-    },
-    {
-     "id": 9002402718086,
-     "n": "AAA T-Bone Steaks, Aged to Perfection",
-     "b": "Cut From Canada AAA",
-     "p": 16.99,
+     "id": 9000663734750,
+     "n": "Fresh Rainbow Trout Fillets",
+     "b": "Ontario's Finest",
+     "p": 9.99,
      "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/steak_tbone.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-15T23:59:59-05:00"
-    },
-    {
-     "id": 9001099100175,
-     "n": "Zucchini",
-     "b": "",
-     "p": 1.49,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/zucchini_squash.jpg",
-     "vf": "2026-12-04T00:00:00-05:00",
-     "vt": "2026-12-15T23:59:59-05:00"
+     "img": "https://portal.lococos.ca/images/flyer/front/rainbow_trout.jpg",
+     "vf": "2026-12-16T00:00:00-05:00",
+     "vt": "2026-12-17T23:59:59-05:00"
     },
     {
      "id": 9003992278520,
@@ -134,6 +114,46 @@
      "img": "https://portal.lococos.ca/images/flyer/front/focaccia-dough-1664463730.jpg",
      "vf": "2026-12-11T00:00:00-05:00",
      "vt": "2026-12-17T23:59:59-05:00"
+    },
+    {
+     "id": 9004087637729,
+     "n": "Prime Rib Beef Burgers, 6 Patties, 852g BOX",
+     "b": "Cardinal Roadhouse",
+     "p": 13.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/prime-rib-beef-burgers-1779293384.jpg",
+     "vf": "2026-12-16T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9000313615057,
+     "n": "Boneless Pork Roast, Shoulder Blade",
+     "b": "Ontario's Finest",
+     "p": 3.49,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/boneless-pork-roast-1643306663.jpg",
+     "vf": "2026-12-16T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9003274278890,
+     "n": "Lean Ground Pork, Lococo's Own",
+     "b": "Ontario's Finest",
+     "p": 2.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/pork_ground2.jpg",
+     "vf": "2026-12-16T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9002651594498,
+     "n": "Chicken Wings",
+     "b": "Ontario's Finest",
+     "p": 3.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/chicken_wings_raw3.jpg",
+     "vf": "2026-12-16T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
     },
     {
      "id": 9001724066835,

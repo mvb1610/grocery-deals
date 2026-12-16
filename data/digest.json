@@ -1,8 +1,8 @@
 {
  "week": "2026-12-10",
- "generated": "2026-12-16T04:45:38.095Z",
- "deals": 4720,
- "flyers": 25,
+ "generated": "2026-12-16T19:55:55.221Z",
+ "deals": 6302,
+ "flyers": 32,
  "lines": [
   {
    "q": "chicken breast",
@@ -16,15 +16,15 @@
      "u": "/lb"
     },
     {
-     "m": "Food Basics",
-     "n": "PRIME, MINA HALAL, FRESH FROM THE FARM OR ZABIHA HALAL FRESH BONELESS SKINLESS CHICKEN BREAST FAMILY PACK",
-     "p": 4.98,
+     "m": "Sobeys",
+     "n": "COMPLIMENTS Fresh AIR-CHILLED Boneless Skinless Chicken Breasts",
+     "p": 5.99,
      "u": "/lb"
     },
     {
      "m": "Sobeys",
-     "n": "COMPLIMENTS Fresh AIR-CHILLED Boneless Skinless Chicken Breasts",
-     "p": 5.99,
+     "n": "COMPLIMENTS Fresh AIR-CHILLED Chicken Breast Halves Family Size",
+     "p": 6.49,
      "u": "/lb"
     }
    ]
@@ -34,12 +34,6 @@
    "max": null,
    "hit": false,
    "deals": [
-    {
-     "m": "Metro",
-     "n": "LEAN GROUND BEEF VALUE PACK OR HALAL LEAN GROUND BEEF",
-     "p": 4.88,
-     "u": "/lb or ea"
-    },
     {
      "m": "Sobeys",
      "n": "Fresh Regular Ground Beef",
@@ -51,6 +45,12 @@
      "n": "PUPO'S PORK-BEEF-VEAL GROUND COMBINATION",
      "p": 4.99,
      "u": ""
+    },
+    {
+     "m": "Foodland",
+     "n": "Family Size Lean Ground Beef",
+     "p": 5.88,
+     "u": "/lb"
     }
    ]
   },
@@ -60,22 +60,22 @@
    "hit": false,
    "deals": [
     {
-     "m": "Metro",
-     "n": "LIFE SMART NATURALIA EGG WHITES",
-     "p": 4.99,
+     "m": "Food Basics",
+     "n": "SELECTION LARGE EGGS",
+     "p": 2,
      "u": "/ea"
     },
     {
-     "m": "Sobeys",
-     "n": "COMPLIMENTS Cozy Coop Large White Eggs",
-     "p": 4.99,
-     "u": ""
+     "m": "Food Basics",
+     "n": "SELECTION LARGE EGGS",
+     "p": 2.98,
+     "u": "/ea"
     },
     {
-     "m": "Farm Boy",
-     "n": "Burnbrae Farms Natures Best or Naturegg Simply Egg Whites",
-     "p": 4.99,
-     "u": "/pkg or ea"
+     "m": "Metro",
+     "n": "SELECTION LARGE EGGS",
+     "p": 4.44,
+     "u": "/ea"
     }
    ]
   },
@@ -85,21 +85,21 @@
    "hit": false,
    "deals": [
     {
+     "m": "Food Basics",
+     "n": "DIVYA PEANUT CHIKKI OR PARLIAMENT MILK RUSK",
+     "p": 3.49,
+     "u": ""
+    },
+    {
+     "m": "No Frills",
+     "n": "NEILSON TRUTASTE MILK, 2 L or INTERNATIONAL DELIGHT COFFEE ENHANCER, 946 mL",
+     "p": 3.99,
+     "u": ""
+    },
+    {
      "m": "No Frills",
      "n": "NEILSON TRUSTASTE MICROFILTERED MILK 4 L or LACTOSE FREE MILK 2 L",
      "p": 4.99,
-     "u": ""
-    },
-    {
-     "m": "Real Canadian Superstore",
-     "n": "BRITANNIA MILK RUSK, 550-560G",
-     "p": 5,
-     "u": ""
-    },
-    {
-     "m": "Real Canadian Superstore",
-     "n": "MILK 2 GO MILK, 6X200ML",
-     "p": 5.5,
      "u": ""
     }
    ]
@@ -111,20 +111,20 @@
    "deals": [
     {
      "m": "Metro",
-     "n": "FROZEN BUTTERBALL OR GRADE A TURKEYS",
+     "n": "FROZEN BUTTERBALL OR TURKEY",
      "p": 1.99,
      "u": ""
     },
     {
-     "m": "Sobeys",
-     "n": "BUTTERBALL Frozen Turkey",
-     "p": 2.77,
+     "m": "Metro",
+     "n": "FRESH BUTTERBALL OR GRADE A TURKEYS",
+     "p": 2.44,
      "u": ""
     },
     {
-     "m": "Shoppers Drug Mart",
-     "n": "WALKER'S ALL-BUTTER SHORTBREAD (150g), LOACKER (175g) or VOORTMAN BAKERY (300g) WAFERS",
-     "p": 3.29,
+     "m": "Sobeys",
+     "n": "Frozen Turkey",
+     "p": 2.77,
      "u": ""
     }
    ]
@@ -135,21 +135,21 @@
    "hit": false,
    "deals": [
     {
+     "m": "Real Canadian Superstore",
+     "n": "FRENCH OR ITALIAN BREAD, 370-568 G",
+     "p": 1.5,
+     "u": ""
+    },
+    {
      "m": "A1 Cash + Carry",
      "n": "BREAD BASKET STAINLESS STEEL",
      "p": 2,
      "u": ""
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "WONDER BREAD OR BUNS",
-     "p": 5,
-     "u": "/or $2.99 ea"
-    },
-    {
-     "m": "FreshCo",
-     "n": "Dempster's Hamburger or Hot Dog Buns 8 pk, Compliments Whole Grain Bread 600 g or Hostess Snack Cakes 202-231 g",
-     "p": 2.59,
+     "m": "No Frills",
+     "n": "WONDER BREAD, 675 g or BUNS, 8's",
+     "p": 2.5,
      "u": ""
     }
    ]
@@ -160,21 +160,21 @@
    "hit": false,
    "deals": [
     {
+     "m": "No Frills",
+     "n": "BEN'S ORIGINAL FAST & FANCY RICE, 132 g or IDAHOAN MASHED POTATOES, 113 g",
+     "p": 1,
+     "u": ""
+    },
+    {
+     "m": "Sobeys",
+     "n": "Twice Baked Potatoes",
+     "p": 1,
+     "u": ""
+    },
+    {
      "m": "Lococo's",
      "n": "Potato Gnocchi, 500g",
      "p": 1.44,
-     "u": ""
-    },
-    {
-     "m": "FreshCo",
-     "n": "Betty Crocker Mashed Potatoes Homestyle 141-215 g",
-     "p": 2.25,
-     "u": ""
-    },
-    {
-     "m": "Commisso's Fresh Foods",
-     "n": "The Little Potato Company Assorted Mini Potatoes",
-     "p": 2.99,
      "u": ""
     }
    ]
@@ -197,10 +197,10 @@
      "u": ""
     },
     {
-     "m": "Food Basics",
-     "n": "RED DELICIOUS APPLES",
-     "p": 1.99,
-     "u": "/lb"
+     "m": "Farm Boy",
+     "n": "Farm Boy™ Cranberry Apple Sausage Stuffing",
+     "p": 1.39,
+     "u": ""
     }
    ]
   }
