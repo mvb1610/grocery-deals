@@ -1,6 +1,6 @@
 {
  "week": "2026-12-10",
- "generated": "2026-12-15T07:41:05.591Z",
+ "generated": "2026-12-16T04:45:38.095Z",
  "deals": 4720,
  "flyers": 25,
  "lines": [
@@ -60,16 +60,16 @@
    "hit": false,
    "deals": [
     {
-     "m": "Sobeys",
-     "n": "COMPLIMENTS Cozy Coop Large White Eggs",
-     "p": 4.99,
-     "u": ""
-    },
-    {
      "m": "Metro",
      "n": "LIFE SMART NATURALIA EGG WHITES",
      "p": 4.99,
      "u": "/ea"
+    },
+    {
+     "m": "Sobeys",
+     "n": "COMPLIMENTS Cozy Coop Large White Eggs",
+     "p": 4.99,
+     "u": ""
     },
     {
      "m": "Farm Boy",

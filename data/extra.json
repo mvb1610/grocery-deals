@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-15T07:41:03.221Z",
+ "scanned": "2026-12-16T04:45:35.724Z",
  "stores": [
   {
    "m": "Lococo's",
@@ -23,26 +23,6 @@
      "u": "lb",
      "img": "https://portal.lococos.ca/images/flyer/front/steak_tbone.jpg",
      "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-15T23:59:59-05:00"
-    },
-    {
-     "id": 9000476012667,
-     "n": "Wild Twist Apples",
-     "b": "",
-     "p": 2.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/wild-twist-apple-1708447707.jpg",
-     "vf": "2026-12-09T00:00:00-05:00",
-     "vt": "2026-12-15T23:59:59-05:00"
-    },
-    {
-     "id": 9003251554946,
-     "n": "Fuji Apples",
-     "b": "",
-     "p": 1.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/apples_fuji2.jpg",
-     "vf": "2026-12-09T00:00:00-05:00",
      "vt": "2026-12-15T23:59:59-05:00"
     },
     {
@@ -72,16 +52,6 @@
      "p": 7.99,
      "u": "lb",
      "img": "https://portal.lococos.ca/images/flyer/front/inside_round_roast.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9002269526888,
-     "n": "Jumbo Iceberg Lettuce",
-     "b": "",
-     "p": 1.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/iceberg_lettuce.jpg",
      "vf": "2026-12-14T00:00:00-05:00",
      "vt": "2026-12-17T23:59:59-05:00"
     },
@@ -166,36 +136,6 @@
      "vt": "2026-12-17T23:59:59-05:00"
     },
     {
-     "id": 9001778411707,
-     "n": "Red Potatoes, 5lb BAG",
-     "b": "",
-     "p": 2.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/potatoes_red.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9002179824918,
-     "n": "Waxed Turnips, (Rutabagas)",
-     "b": "Ontario's Finest",
-     "p": 0.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/turnip.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9002185767501,
-     "n": "Boston Lettuce, Hydroponic",
-     "b": "Ontario's Finest",
-     "p": 1.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/boston_lettuce2.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
      "id": 9001724066835,
      "n": "Romaine Hearts, PACK OF 3",
      "b": "",
@@ -216,6 +156,16 @@
      "vt": "2026-12-20T23:59:59-05:00"
     },
     {
+     "id": 9002269526888,
+     "n": "Jumbo Iceberg Lettuce",
+     "b": "",
+     "p": 1.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/iceberg_lettuce.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
      "id": 9000495222484,
      "n": "Brussels Sprouts",
      "b": "",
@@ -223,6 +173,56 @@
      "u": "lb",
      "img": "https://portal.lococos.ca/images/flyer/front/brussels_sprouts3.jpg",
      "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9001778411707,
+     "n": "Red Potatoes, 5lb BAG",
+     "b": "",
+     "p": 2.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/potatoes_red.jpg",
+     "vf": "2026-12-11T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9002179824918,
+     "n": "Waxed Turnips, (Rutabagas)",
+     "b": "Ontario's Finest",
+     "p": 0.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/turnip.jpg",
+     "vf": "2026-12-11T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9002185767501,
+     "n": "Boston Lettuce, Hydroponic",
+     "b": "Ontario's Finest",
+     "p": 1.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/boston_lettuce2.jpg",
+     "vf": "2026-12-11T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9000476012667,
+     "n": "Wild Twist Apples",
+     "b": "",
+     "p": 2.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/wild-twist-apple-1708447707.jpg",
+     "vf": "2026-12-09T00:00:00-05:00",
+     "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9003251554946,
+     "n": "Fuji Apples",
+     "b": "",
+     "p": 1.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/apples_fuji2.jpg",
+     "vf": "2026-12-09T00:00:00-05:00",
      "vt": "2026-12-20T23:59:59-05:00"
     },
     {
