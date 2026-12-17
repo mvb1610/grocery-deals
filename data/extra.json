@@ -1,5 +1,5 @@
 {
- "scanned": "2026-12-16T19:55:52.652Z",
+ "scanned": "2026-12-17T16:36:33.298Z",
  "stores": [
   {
    "m": "Lococo's",
@@ -116,16 +116,6 @@
      "vt": "2026-12-17T23:59:59-05:00"
     },
     {
-     "id": 9004087637729,
-     "n": "Prime Rib Beef Burgers, 6 Patties, 852g BOX",
-     "b": "Cardinal Roadhouse",
-     "p": 13.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/prime-rib-beef-burgers-1779293384.jpg",
-     "vf": "2026-12-16T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
      "id": 9000313615057,
      "n": "Boneless Pork Roast, Shoulder Blade",
      "b": "Ontario's Finest",
@@ -162,16 +152,6 @@
      "p": 2.99,
      "u": "",
      "img": "https://portal.lococos.ca/images/flyer/front/romaine_hearts2.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9000987791610,
-     "n": "Jumbo Cauliflower",
-     "b": "",
-     "p": 2.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/cauliflower.jpg",
      "vf": "2026-12-14T00:00:00-05:00",
      "vt": "2026-12-20T23:59:59-05:00"
     },
@@ -244,6 +224,26 @@
      "img": "https://portal.lococos.ca/images/flyer/front/apples_fuji2.jpg",
      "vf": "2026-12-09T00:00:00-05:00",
      "vt": "2026-12-20T23:59:59-05:00"
+    },
+    {
+     "id": 9000987791610,
+     "n": "Jumbo Cauliflower",
+     "b": "",
+     "p": 2.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/cauliflower.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-22T23:59:59-05:00"
+    },
+    {
+     "id": 9004087637729,
+     "n": "Prime Rib Beef Burgers, 6 Patties, 852g BOX",
+     "b": "Cardinal Roadhouse",
+     "p": 13.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/prime-rib-beef-burgers-1779293384.jpg",
+     "vf": "2026-12-16T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
     },
     {
      "id": 9000333157218,

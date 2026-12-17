@@ -1,12 +1,12 @@
-Niagara grocery deals, week of Thu, Dec 10: 6302 deals from 32 flyers.
+Niagara grocery deals, week of Thu, Dec 17: 4544 deals from 24 flyers.
 
-chicken breast: $4.44/lb at No Frills (CHICKEN BREAST); $5.99/lb at Sobeys (COMPLIMENTS Fresh AIR-CHILLED Boneless S); $6.49/lb at Sobeys (COMPLIMENTS Fresh AIR-CHILLED Chicken Br)
-ground beef: $4.99/lb at Sobeys (Fresh Regular Ground Beef); $4.99 at Pupo's Food Market (PUPO'S PORK-BEEF-VEAL GROUND COMBINATION); $5.88/lb at Foodland (Family Size Lean Ground Beef)
-eggs: $2.00/ea at Food Basics (SELECTION LARGE EGGS); $2.98/ea at Food Basics (SELECTION LARGE EGGS); $4.44/ea at Metro (SELECTION LARGE EGGS)
-milk: $3.49 at Food Basics (DIVYA PEANUT CHIKKI OR PARLIAMENT MILK R); $3.99 at No Frills (NEILSON TRUTASTE MILK, 2 L or INTERNATIO); $4.99 at No Frills (NEILSON TRUSTASTE MICROFILTERED MILK 4 L)
+chicken breast: $6.49/lb at Sobeys (COMPLIMENTS Fresh AIR-CHILLED Chicken Br); $14.00 at Zehrs (SUFRA® HALAL CHICKEN BREASTS, 3'S); $19.99 at M&M Food Market (Chicken Breast Grills)
+ground beef: $4.99 at Pupo's Food Market (PUPO'S PORK-BEEF-VEAL GROUND COMBINATION); $7.49/lb at Food Basics (MEDIUM GROUND BEEF FAMILY PACK); $7.50/ea at Shoppers Drug Mart (MEDIUM GRASS FED GROUND BEEF)
+eggs: $2.00/ea at Food Basics (SELECTION LARGE EGGS); $2.98/ea at Food Basics (SELECTION LARGE EGGS); $3.49/ea, saturday, december 19 & sunday, december 20 only! at Shoppers Drug Mart (GRADE "A" LARGE WHITE EGGS)
+milk: $2.79/ea at Shoppers Drug Mart (NEILSON CREAM or MILK2GO); $3.49 at Food Basics (DIVYA PEANUT CHIKKI OR PARLIAMENT MILK R); $3.99 at No Frills (NEILSON TRUTASTE MILK, 2 L or INTERNATIO)
 butter: $1.99 at Metro (FROZEN BUTTERBALL OR TURKEY); $2.44 at Metro (FRESH BUTTERBALL OR GRADE A TURKEYS); $2.77 at Sobeys (Frozen Turkey)
-bread: $1.50 at Real Canadian Superstore (FRENCH OR ITALIAN BREAD, 370-568 G); $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL); $2.50 at No Frills (WONDER BREAD, 675 g or BUNS, 8's)
+bread: $1.50 at Real Canadian Superstore (FRENCH OR ITALIAN BREAD, 370-568 G); $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL); $2.49/ea saturday, december 19 & sunday, december 20 only! at Shoppers Drug Mart (WONDER WHITE or WHOLE WHEAT BREAD 675g)
 potatoes: $1.00 at No Frills (BEN'S ORIGINAL FAST & FANCY RICE, 132 g ); $1.00 at Sobeys (Twice Baked Potatoes); $1.44 at Lococo's (Potato Gnocchi, 500g)
-apples: $0.96/lb at FreshCo (Navel Oranges Product of USA or Red Prin); $1.00 at Pupo's Food Market (ROYAL GALA APPLES); $1.39 at Farm Boy (Farm Boy™ Cranberry Apple Sausage Stuffi)
+apples: $1.00 at Pupo's Food Market (ROYAL GALA APPLES); $1.39 at Farm Boy (Farm Boy™ Cranberry Apple Sausage Stuffi); $1.98/lb at Walmart (Bulk Honeycrisp apples)
 
 Open the app: https://mvb1610.github.io/grocery-deals/

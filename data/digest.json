@@ -1,8 +1,8 @@
 {
- "week": "2026-12-10",
- "generated": "2026-12-16T19:55:55.221Z",
- "deals": 6302,
- "flyers": 32,
+ "week": "2026-12-17",
+ "generated": "2026-12-17T16:36:35.311Z",
+ "deals": 4544,
+ "flyers": 24,
  "lines": [
   {
    "q": "chicken breast",
@@ -10,22 +10,22 @@
    "hit": false,
    "deals": [
     {
-     "m": "No Frills",
-     "n": "CHICKEN BREAST",
-     "p": 4.44,
-     "u": "/lb"
-    },
-    {
-     "m": "Sobeys",
-     "n": "COMPLIMENTS Fresh AIR-CHILLED Boneless Skinless Chicken Breasts",
-     "p": 5.99,
-     "u": "/lb"
-    },
-    {
      "m": "Sobeys",
      "n": "COMPLIMENTS Fresh AIR-CHILLED Chicken Breast Halves Family Size",
      "p": 6.49,
      "u": "/lb"
+    },
+    {
+     "m": "Zehrs",
+     "n": "SUFRA® HALAL CHICKEN BREASTS, 3'S",
+     "p": 14,
+     "u": ""
+    },
+    {
+     "m": "M&M Food Market",
+     "n": "Chicken Breast Grills",
+     "p": 19.99,
+     "u": ""
     }
    ]
   },
@@ -35,22 +35,22 @@
    "hit": false,
    "deals": [
     {
-     "m": "Sobeys",
-     "n": "Fresh Regular Ground Beef",
-     "p": 4.99,
-     "u": "/lb"
-    },
-    {
      "m": "Pupo's Food Market",
      "n": "PUPO'S PORK-BEEF-VEAL GROUND COMBINATION",
      "p": 4.99,
      "u": ""
     },
     {
-     "m": "Foodland",
-     "n": "Family Size Lean Ground Beef",
-     "p": 5.88,
+     "m": "Food Basics",
+     "n": "MEDIUM GROUND BEEF FAMILY PACK",
+     "p": 7.49,
      "u": "/lb"
+    },
+    {
+     "m": "Shoppers Drug Mart",
+     "n": "MEDIUM GRASS FED GROUND BEEF",
+     "p": 7.5,
+     "u": "/ea"
     }
    ]
   },
@@ -72,10 +72,10 @@
      "u": "/ea"
     },
     {
-     "m": "Metro",
-     "n": "SELECTION LARGE EGGS",
-     "p": 4.44,
-     "u": "/ea"
+     "m": "Shoppers Drug Mart",
+     "n": "GRADE \"A\" LARGE WHITE EGGS",
+     "p": 3.49,
+     "u": "/ea, saturday, december 19 & sunday, december 20 only!"
     }
    ]
   },
@@ -84,6 +84,12 @@
    "max": null,
    "hit": false,
    "deals": [
+    {
+     "m": "Shoppers Drug Mart",
+     "n": "NEILSON CREAM or MILK2GO",
+     "p": 2.79,
+     "u": "/ea"
+    },
     {
      "m": "Food Basics",
      "n": "DIVYA PEANUT CHIKKI OR PARLIAMENT MILK RUSK",
@@ -94,12 +100,6 @@
      "m": "No Frills",
      "n": "NEILSON TRUTASTE MILK, 2 L or INTERNATIONAL DELIGHT COFFEE ENHANCER, 946 mL",
      "p": 3.99,
-     "u": ""
-    },
-    {
-     "m": "No Frills",
-     "n": "NEILSON TRUSTASTE MICROFILTERED MILK 4 L or LACTOSE FREE MILK 2 L",
-     "p": 4.99,
      "u": ""
     }
    ]
@@ -147,10 +147,10 @@
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "WONDER BREAD, 675 g or BUNS, 8's",
-     "p": 2.5,
-     "u": ""
+     "m": "Shoppers Drug Mart",
+     "n": "WONDER WHITE or WHOLE WHEAT BREAD 675g",
+     "p": 2.49,
+     "u": "/ea saturday, december 19 & sunday, december 20 only!"
     }
    ]
   },
@@ -185,12 +185,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "FreshCo",
-     "n": "Navel Oranges Product of USA or Red Prince Apples Product of Ontario, Canada Extra Fancy Grade 2.12/kg",
-     "p": 0.96,
-     "u": "/lb"
-    },
-    {
      "m": "Pupo's Food Market",
      "n": "ROYAL GALA APPLES",
      "p": 1,
@@ -201,6 +195,12 @@
      "n": "Farm Boy™ Cranberry Apple Sausage Stuffing",
      "p": 1.39,
      "u": ""
+    },
+    {
+     "m": "Walmart",
+     "n": "Bulk Honeycrisp apples",
+     "p": 1.98,
+     "u": "/lb"
     }
    ]
   }
