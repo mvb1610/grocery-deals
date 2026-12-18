@@ -1,119 +1,19 @@
 {
- "scanned": "2026-12-17T16:36:33.298Z",
+ "scanned": "2026-12-18T16:15:37.149Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
     {
-     "id": 9000663734750,
-     "n": "Fresh Rainbow Trout Fillets",
-     "b": "Ontario's Finest",
-     "p": 9.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/rainbow_trout.jpg",
+     "id": 9004087637729,
+     "n": "Prime Rib Beef Burgers, 6 Patties, 852g BOX",
+     "b": "Cardinal Roadhouse",
+     "p": 13.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/prime-rib-beef-burgers-1779293384.jpg",
      "vf": "2026-12-16T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9003992278520,
-     "n": "Pork Back Ribs",
-     "b": "Ontario's Finest",
-     "p": 4.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/pork_back_ribs.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9004256454327,
-     "n": "Inside Round Roast, Aged to Perfection",
-     "b": "Cut From Canada AA",
-     "p": 7.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/inside_round_roast.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9003647680732,
-     "n": "Assorted Pierogies, Frozen, 2lb BAG",
-     "b": "J.J. Wilk",
-     "p": 2.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/jj_wilk_perogies.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9001169135954,
-     "n": "Sweet Apple Straws, Select Varieties, 142g",
-     "b": "Fruitana",
-     "p": 3.77,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/sweet-apple-straws-1783612701.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9001007501386,
-     "n": "Crispy Fries, 4.5lb BAG",
-     "b": "Frozen",
-     "p": 7.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/french_fries_crispy_mccain.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9003208823742,
-     "n": "Potato Gnocchi, 500g",
-     "b": "Lococo's Own",
-     "p": 1.44,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/potato-gnocchi-1714659301.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9004268318829,
-     "n": "Extra Virgin Olive Oil, 1L",
-     "b": "Borrelli or Davanti",
-     "p": 11.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/extra-virgin-olive-oil-1745085566.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9002707379307,
-     "n": "Cheddar Cheese, Mature or Special Reserve, 200g",
-     "b": "Ireland's Own",
-     "p": 4.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/cheddar-cheese-1783001480.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9004283016279,
-     "n": "Salami, White Label, 250g",
-     "b": "Mastro",
-     "p": 4.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/salami-1793892698.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
-    },
-    {
-     "id": 9001026472971,
-     "n": "Focaccia Dough, Frozen, 680g",
-     "b": "Il Fornaio",
-     "p": 3.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/focaccia-dough-1664463730.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-17T23:59:59-05:00"
+     "vt": "2026-12-20T23:59:59-05:00"
     },
     {
      "id": 9000313615057,
@@ -146,26 +46,6 @@
      "vt": "2026-12-20T23:59:59-05:00"
     },
     {
-     "id": 9001724066835,
-     "n": "Romaine Hearts, PACK OF 3",
-     "b": "",
-     "p": 2.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/romaine_hearts2.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9002269526888,
-     "n": "Jumbo Iceberg Lettuce",
-     "b": "",
-     "p": 1.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/iceberg_lettuce.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
      "id": 9000495222484,
      "n": "Brussels Sprouts",
      "b": "",
@@ -182,16 +62,6 @@
      "p": 2.99,
      "u": "",
      "img": "https://portal.lococos.ca/images/flyer/front/potatoes_red.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9002179824918,
-     "n": "Waxed Turnips, (Rutabagas)",
-     "b": "Ontario's Finest",
-     "p": 0.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/turnip.jpg",
      "vf": "2026-12-11T00:00:00-05:00",
      "vt": "2026-12-20T23:59:59-05:00"
     },
@@ -226,6 +96,36 @@
      "vt": "2026-12-20T23:59:59-05:00"
     },
     {
+     "id": 9000698282446,
+     "n": "AAA Sirloin Tip Roast, Aged to Perfection",
+     "b": "Cut From Canada AAA",
+     "p": 9.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/sirloin_tip_roast5.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
+     "vt": "2026-12-22T23:59:59-05:00"
+    },
+    {
+     "id": 9003018485282,
+     "n": "Boneless",
+     "b": "Ontario's Finest",
+     "p": 3.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/pork_chops_boneless.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
+     "vt": "2026-12-22T23:59:59-05:00"
+    },
+    {
+     "id": 9001724066835,
+     "n": "Romaine Hearts, PACK OF 3",
+     "b": "",
+     "p": 2.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/romaine_hearts2.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-22T23:59:59-05:00"
+    },
+    {
      "id": 9000987791610,
      "n": "Jumbo Cauliflower",
      "b": "",
@@ -236,13 +136,73 @@
      "vt": "2026-12-22T23:59:59-05:00"
     },
     {
-     "id": 9004087637729,
-     "n": "Prime Rib Beef Burgers, 6 Patties, 852g BOX",
-     "b": "Cardinal Roadhouse",
-     "p": 13.99,
+     "id": 9000826490276,
+     "n": "Breaded Coconut Butterfly Shrimp, Frozen, 340g",
+     "b": "Ocean Jewel",
+     "p": 7.99,
      "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/prime-rib-beef-burgers-1779293384.jpg",
-     "vf": "2026-12-16T00:00:00-05:00",
+     "img": "https://portal.lococos.ca/images/flyer/front/breaded-coconut-butterfly-shrimp-1797525238.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9004031092719,
+     "n": "Breaded Butterfly Shrimp, Frozen, 340g",
+     "b": "Ocean Jewel",
+     "p": 7.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/breaded-butterfly-shrimp-1797525206.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9004023615754,
+     "n": "Herb & Garlic Butterfly Shrimp, Frozen, 800g",
+     "b": "Rock Harbour",
+     "p": 22.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/herb-garlic-butterfly-shrimp-1700752746.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9004041437736,
+     "n": "Freezer Bags, Medium (75pk) or Large (40pk)",
+     "b": "Titan",
+     "p": 3.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/freezer-bags-1751304227.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9003718732916,
+     "n": "Paper Towels, 6 = 12",
+     "b": "Bounty",
+     "p": 14.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/paper-towels-1773930070.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9002934291688,
+     "n": "Chex Mix, Original or Cheddar",
+     "b": "General Mills",
+     "p": 5,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/original-or-cheddar-1797524840.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9000329169144,
+     "n": "Sliced Meat, 200g",
+     "b": "Vitale",
+     "p": 9.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/prosciutto-or-antipasto-1732807601.jpg",
+     "vf": "2026-12-18T00:00:00-05:00",
      "vt": "2026-12-24T23:59:59-05:00"
     },
     {
@@ -253,6 +213,26 @@
      "u": "lb",
      "img": "https://portal.lococos.ca/images/flyer/front/ham_smoked_springers.jpg",
      "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9002269526888,
+     "n": "Jumbo Iceberg Lettuce",
+     "b": "",
+     "p": 1.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/iceberg_lettuce.jpg",
+     "vf": "2026-12-14T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9002179824918,
+     "n": "Waxed Turnips, (Rutabagas)",
+     "b": "Ontario's Finest",
+     "p": 0.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/turnip.jpg",
+     "vf": "2026-12-11T00:00:00-05:00",
      "vt": "2026-12-24T23:59:59-05:00"
     },
     {
