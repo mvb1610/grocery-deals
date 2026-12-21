@@ -1,100 +1,10 @@
 {
- "scanned": "2026-12-20T15:41:57.014Z",
+ "scanned": "2026-12-21T19:50:00.945Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
-    {
-     "id": 9004087637729,
-     "n": "Prime Rib Beef Burgers, 6 Patties, 852g BOX",
-     "b": "Cardinal Roadhouse",
-     "p": 13.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/prime-rib-beef-burgers-1779293384.jpg",
-     "vf": "2026-12-16T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9000313615057,
-     "n": "Boneless Pork Roast, Shoulder Blade",
-     "b": "Ontario's Finest",
-     "p": 3.49,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/boneless-pork-roast-1643306663.jpg",
-     "vf": "2026-12-16T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9003274278890,
-     "n": "Lean Ground Pork, Lococo's Own",
-     "b": "Ontario's Finest",
-     "p": 2.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/pork_ground2.jpg",
-     "vf": "2026-12-16T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9002651594498,
-     "n": "Chicken Wings",
-     "b": "Ontario's Finest",
-     "p": 3.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/chicken_wings_raw3.jpg",
-     "vf": "2026-12-16T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9000495222484,
-     "n": "Brussels Sprouts",
-     "b": "",
-     "p": 2.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/brussels_sprouts3.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9001778411707,
-     "n": "Red Potatoes, 5lb BAG",
-     "b": "",
-     "p": 2.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/potatoes_red.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9002185767501,
-     "n": "Boston Lettuce, Hydroponic",
-     "b": "Ontario's Finest",
-     "p": 1.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/boston_lettuce2.jpg",
-     "vf": "2026-12-11T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9000476012667,
-     "n": "Wild Twist Apples",
-     "b": "",
-     "p": 2.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/wild-twist-apple-1708447707.jpg",
-     "vf": "2026-12-09T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
-    {
-     "id": 9003251554946,
-     "n": "Fuji Apples",
-     "b": "",
-     "p": 1.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/apples_fuji2.jpg",
-     "vf": "2026-12-09T00:00:00-05:00",
-     "vt": "2026-12-20T23:59:59-05:00"
-    },
     {
      "id": 9000698282446,
      "n": "AAA Sirloin Tip Roast, Aged to Perfection",
@@ -134,6 +44,96 @@
      "img": "https://portal.lococos.ca/images/flyer/front/cauliflower.jpg",
      "vf": "2026-12-14T00:00:00-05:00",
      "vt": "2026-12-22T23:59:59-05:00"
+    },
+    {
+     "id": 9000830873041,
+     "n": "Fresh Local Turkeys",
+     "b": "Ontario's Finest",
+     "p": 2.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/fresh-turkeys-1649341035.jpeg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9002852383083,
+     "n": "Romaine Lettuce",
+     "b": "",
+     "p": 1.99,
+     "u": "ea",
+     "img": "https://portal.lococos.ca/images/flyer/front/romaine-lettuce-1704813449.jpg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9003870601730,
+     "n": "AAA Whole Beef Brisket, Aged to Perfection,",
+     "b": "Cut From Canada AAA",
+     "p": 5.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/beef_brisket_whole.jpg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9001131570045,
+     "n": "Sliced Bacon, 375g",
+     "b": "Schneiders",
+     "p": 5.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/bacon_schneiders2.jpg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9004194152724,
+     "n": "Jumbo Garlic",
+     "b": "Ontario's Finest",
+     "p": 9.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/garlic.jpg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9002216345904,
+     "n": "Honeycrisp Apples",
+     "b": "Ontario's Finest",
+     "p": 2.99,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/apples_honey_crisp2.jpg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9000970628460,
+     "n": "Mini Black Forest Ham, 1Kg",
+     "b": "Springer's",
+     "p": 12.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/ham_black_forest_springers2.jpg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9003539313656,
+     "n": "Kolbassa, 375g",
+     "b": "Springer's",
+     "p": 4.99,
+     "u": "",
+     "img": "https://portal.lococos.ca/images/flyer/front/springers_kolbassa_ham.jpg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
+    },
+    {
+     "id": 9001442876378,
+     "n": "Sweet Pickled Pork Back, (Peameal-style), Lococo's Own",
+     "b": "Ontario's Finest",
+     "p": 3.49,
+     "u": "lb",
+     "img": "https://portal.lococos.ca/images/flyer/front/peameal_bacon2.jpg",
+     "vf": "2026-12-21T00:00:00-05:00",
+     "vt": "2026-12-24T23:59:59-05:00"
     },
     {
      "id": 9000826490276,

@@ -1,7 +1,7 @@
 {
  "week": "2026-12-17",
- "generated": "2026-12-20T15:41:59.466Z",
- "deals": 4683,
+ "generated": "2026-12-21T19:50:02.988Z",
+ "deals": 4688,
  "flyers": 24,
  "lines": [
   {
@@ -72,10 +72,10 @@
      "u": "/ea"
     },
     {
-     "m": "Shoppers Drug Mart",
-     "n": "GRADE \"A\" LARGE WHITE EGGS",
-     "p": 3.49,
-     "u": "/ea, saturday, december 19 & sunday, december 20 only!"
+     "m": "Metro",
+     "n": "SELECTION LARGE EGGS",
+     "p": 4.44,
+     "u": "/ea"
     }
    ]
   },
@@ -147,10 +147,10 @@
      "u": ""
     },
     {
-     "m": "Shoppers Drug Mart",
-     "n": "WONDER WHITE or WHOLE WHEAT BREAD 675g",
-     "p": 2.49,
-     "u": "/ea saturday, december 19 & sunday, december 20 only!"
+     "m": "No Frills",
+     "n": "WONDER BREAD, 675 g or BUNS, 8's",
+     "p": 2.5,
+     "u": ""
     }
    ]
   },
