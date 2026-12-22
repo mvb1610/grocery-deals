@@ -1,7 +1,7 @@
 {
  "week": "2026-12-17",
- "generated": "2026-12-21T19:50:02.988Z",
- "deals": 4688,
+ "generated": "2026-12-22T17:33:57.167Z",
+ "deals": 4687,
  "flyers": 24,
  "lines": [
   {
@@ -66,15 +66,15 @@
      "u": "/ea"
     },
     {
+     "m": "Giant Tiger",
+     "n": "Large white eggs",
+     "p": 2.44,
+     "u": ""
+    },
+    {
      "m": "Food Basics",
      "n": "SELECTION LARGE EGGS",
      "p": 2.98,
-     "u": "/ea"
-    },
-    {
-     "m": "Metro",
-     "n": "SELECTION LARGE EGGS",
-     "p": 4.44,
      "u": "/ea"
     }
    ]
@@ -172,9 +172,9 @@
      "u": ""
     },
     {
-     "m": "Food Basics",
-     "n": "IDAHOAN MASHED POTATO MIX",
-     "p": 1.49,
+     "m": "Giant Tiger",
+     "n": "10 lb bagged russet potatoes",
+     "p": 1.44,
      "u": ""
     }
    ]
