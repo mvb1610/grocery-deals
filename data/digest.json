@@ -1,8 +1,8 @@
 {
  "week": "2026-12-17",
- "generated": "2026-12-22T17:33:57.167Z",
- "deals": 4687,
- "flyers": 24,
+ "generated": "2026-12-23T17:18:47.324Z",
+ "deals": 4874,
+ "flyers": 27,
  "lines": [
   {
    "q": "chicken breast",
@@ -16,15 +16,15 @@
      "u": "/lb"
     },
     {
-     "m": "Zehrs",
-     "n": "SUFRA® HALAL CHICKEN BREASTS, 3'S",
+     "m": "Real Canadian Superstore",
+     "n": "MAPLE LEAF PRIME BONELESS, SKINLESS CHICKEN BREAST, 3'S",
      "p": 14,
      "u": ""
     },
     {
-     "m": "M&M Food Market",
-     "n": "Chicken Breast Grills",
-     "p": 19.99,
+     "m": "Zehrs",
+     "n": "SUFRA® HALAL CHICKEN BREASTS, 3'S",
+     "p": 14,
      "u": ""
     }
    ]
@@ -47,10 +47,10 @@
      "u": "/lb"
     },
     {
-     "m": "Shoppers Drug Mart",
-     "n": "MEDIUM GRASS FED GROUND BEEF",
-     "p": 7.5,
-     "u": "/ea"
+     "m": "Metro",
+     "n": "MEDIUM GROUND BEEF VALUE PACK",
+     "p": 8.49,
+     "u": "/lb"
     }
    ]
   },
@@ -85,12 +85,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "Shoppers Drug Mart",
-     "n": "NEILSON CREAM or MILK2GO",
-     "p": 2.79,
-     "u": "/ea"
-    },
-    {
      "m": "Food Basics",
      "n": "DIVYA PEANUT CHIKKI OR PARLIAMENT MILK RUSK",
      "p": 3.49,
@@ -100,6 +94,12 @@
      "m": "No Frills",
      "n": "NEILSON TRUTASTE MILK, 2 L or INTERNATIONAL DELIGHT COFFEE ENHANCER, 946 mL",
      "p": 3.99,
+     "u": ""
+    },
+    {
+     "m": "Walmart",
+     "n": "Natrel fine-filtered milk",
+     "p": 5.98,
      "u": ""
     }
    ]

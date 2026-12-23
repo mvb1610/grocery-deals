@@ -1,50 +1,10 @@
 {
- "scanned": "2026-12-22T17:33:54.845Z",
+ "scanned": "2026-12-23T17:18:45.331Z",
  "stores": [
   {
    "m": "Lococo's",
    "source": "https://www.lococos.ca/specials",
    "items": [
-    {
-     "id": 9000698282446,
-     "n": "AAA Sirloin Tip Roast, Aged to Perfection",
-     "b": "Cut From Canada AAA",
-     "p": 9.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/sirloin_tip_roast5.jpg",
-     "vf": "2026-12-18T00:00:00-05:00",
-     "vt": "2026-12-22T23:59:59-05:00"
-    },
-    {
-     "id": 9003018485282,
-     "n": "Boneless",
-     "b": "Ontario's Finest",
-     "p": 3.99,
-     "u": "lb",
-     "img": "https://portal.lococos.ca/images/flyer/front/pork_chops_boneless.jpg",
-     "vf": "2026-12-18T00:00:00-05:00",
-     "vt": "2026-12-22T23:59:59-05:00"
-    },
-    {
-     "id": 9001724066835,
-     "n": "Romaine Hearts, PACK OF 3",
-     "b": "",
-     "p": 2.99,
-     "u": "",
-     "img": "https://portal.lococos.ca/images/flyer/front/romaine_hearts2.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-22T23:59:59-05:00"
-    },
-    {
-     "id": 9000987791610,
-     "n": "Jumbo Cauliflower",
-     "b": "",
-     "p": 2.99,
-     "u": "ea",
-     "img": "https://portal.lococos.ca/images/flyer/front/cauliflower.jpg",
-     "vf": "2026-12-14T00:00:00-05:00",
-     "vt": "2026-12-22T23:59:59-05:00"
-    },
     {
      "id": 9000830873041,
      "n": "Fresh Local Turkeys",
