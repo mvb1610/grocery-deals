@@ -1,8 +1,8 @@
 {
- "week": "2026-12-17",
- "generated": "2026-12-23T17:18:47.324Z",
- "deals": 4874,
- "flyers": 27,
+ "week": "2026-12-24",
+ "generated": "2026-12-24T17:16:39.493Z",
+ "deals": 5405,
+ "flyers": 31,
  "lines": [
   {
    "q": "chicken breast",
@@ -16,14 +16,14 @@
      "u": "/lb"
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "MAPLE LEAF PRIME BONELESS, SKINLESS CHICKEN BREAST, 3'S",
-     "p": 14,
-     "u": ""
+     "m": "Foodland",
+     "n": "COMPLIMENTS AIR-CHILLED Split Chicken Breasts",
+     "p": 7.49,
+     "u": "/lb"
     },
     {
-     "m": "Zehrs",
-     "n": "SUFRA® HALAL CHICKEN BREASTS, 3'S",
+     "m": "Real Canadian Superstore",
+     "n": "MAPLE LEAF PRIME BONELESS, SKINLESS CHICKEN BREAST, 3'S",
      "p": 14,
      "u": ""
     }
@@ -35,21 +35,21 @@
    "hit": false,
    "deals": [
     {
-     "m": "Pupo's Food Market",
-     "n": "PUPO'S PORK-BEEF-VEAL GROUND COMBINATION",
-     "p": 4.99,
-     "u": ""
+     "m": "Big Red Markets",
+     "n": "FRESH GROUND TRIPLE MIX BEEF-PORK-VEAL",
+     "p": 5.99,
+     "u": "/lb"
+    },
+    {
+     "m": "Sobeys",
+     "n": "Fresh Medium Ground Chuck Beef",
+     "p": 6.99,
+     "u": "/lb"
     },
     {
      "m": "Food Basics",
      "n": "MEDIUM GROUND BEEF FAMILY PACK",
      "p": 7.49,
-     "u": "/lb"
-    },
-    {
-     "m": "Metro",
-     "n": "MEDIUM GROUND BEEF VALUE PACK",
-     "p": 8.49,
      "u": "/lb"
     }
    ]
@@ -98,7 +98,7 @@
     },
     {
      "m": "Walmart",
-     "n": "Natrel fine-filtered milk",
+     "n": "NATREL Fine-filtered milk",
      "p": 5.98,
      "u": ""
     }
@@ -147,10 +147,10 @@
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "WONDER BREAD, 675 g or BUNS, 8's",
-     "p": 2.5,
-     "u": ""
+     "m": "Shoppers Drug Mart",
+     "n": "WONDER WHITE or WHOLE WHEAT BREAD",
+     "p": 2.49,
+     "u": "/ea, saturday, december 26 & sunday, december 27 only!"
     }
    ]
   },
@@ -160,14 +160,14 @@
    "hit": false,
    "deals": [
     {
-     "m": "No Frills",
-     "n": "BEN'S ORIGINAL FAST & FANCY RICE, 132 g or IDAHOAN MASHED POTATOES, 113 g",
+     "m": "Sobeys",
+     "n": "Twice Baked Potatoes",
      "p": 1,
      "u": ""
     },
     {
-     "m": "Sobeys",
-     "n": "Twice Baked Potatoes",
+     "m": "No Frills",
+     "n": "BEN'S ORIGINAL FAST & FANCY RICE, 132 g or IDAHOAN MASHED POTATOES, 113 g",
      "p": 1,
      "u": ""
     },
@@ -185,12 +185,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "Pupo's Food Market",
-     "n": "ROYAL GALA APPLES",
-     "p": 1,
-     "u": ""
-    },
-    {
      "m": "Farm Boy",
      "n": "Farm Boy™ Cranberry Apple Sausage Stuffing",
      "p": 1.39,
@@ -200,6 +194,12 @@
      "m": "Walmart",
      "n": "Bulk Honeycrisp apples",
      "p": 1.98,
+     "u": "/lb"
+    },
+    {
+     "m": "Foodland",
+     "n": "PRODUCT OF ONTARIO Red Prince Apples",
+     "p": 1.99,
      "u": "/lb"
     }
    ]
