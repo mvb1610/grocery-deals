@@ -1,8 +1,8 @@
 {
  "week": "2026-12-24",
- "generated": "2026-12-24T17:16:39.493Z",
- "deals": 5405,
- "flyers": 31,
+ "generated": "2026-12-25T17:14:53.412Z",
+ "deals": 3580,
+ "flyers": 24,
  "lines": [
   {
    "q": "chicken breast",
@@ -10,9 +10,9 @@
    "hit": false,
    "deals": [
     {
-     "m": "Sobeys",
-     "n": "COMPLIMENTS Fresh AIR-CHILLED Chicken Breast Halves Family Size",
-     "p": 6.49,
+     "m": "Commisso's Fresh Foods",
+     "n": "Fresh Ontario Poultry Boneless Skinless Chicken Breast",
+     "p": 5.99,
      "u": "/lb"
     },
     {
@@ -22,10 +22,10 @@
      "u": "/lb"
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "MAPLE LEAF PRIME BONELESS, SKINLESS CHICKEN BREAST, 3'S",
-     "p": 14,
-     "u": ""
+     "m": "Farm Boy",
+     "n": "Farm Boy™ Stuffed Chicken Breast",
+     "p": 9.99,
+     "u": "/lb 22.02/kg"
     }
    ]
   },
@@ -66,15 +66,15 @@
      "u": "/ea"
     },
     {
-     "m": "Giant Tiger",
-     "n": "Large white eggs",
-     "p": 2.44,
-     "u": ""
-    },
-    {
      "m": "Food Basics",
      "n": "SELECTION LARGE EGGS",
      "p": 2.98,
+     "u": "/ea"
+    },
+    {
+     "m": "Shoppers Drug Mart",
+     "n": "GRADE \"A\" LARGE WHITE EGGS",
+     "p": 3.49,
      "u": "/ea"
     }
    ]
@@ -91,15 +91,15 @@
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "NEILSON TRUTASTE MILK, 2 L or INTERNATIONAL DELIGHT COFFEE ENHANCER, 946 mL",
-     "p": 3.99,
-     "u": ""
-    },
-    {
      "m": "Walmart",
      "n": "NATREL Fine-filtered milk",
      "p": 5.98,
+     "u": ""
+    },
+    {
+     "m": "No Frills",
+     "n": "NEILSON TRUTASTE, 4 L, LACTOSE FREE MILK, 2 L OR PROTEIN MILK, 1.89 L",
+     "p": 5.99,
      "u": ""
     }
    ]
@@ -110,21 +110,21 @@
    "hit": false,
    "deals": [
     {
-     "m": "Metro",
-     "n": "FROZEN BUTTERBALL OR TURKEY",
-     "p": 1.99,
+     "m": "Shoppers Drug Mart",
+     "n": "WALKERS ALL-BUTTER SHORTBREAD (150g), LOACKER (175g) or VOORTMAN BAKERY (300g) WAFERS",
+     "p": 3.29,
      "u": ""
     },
     {
-     "m": "Metro",
-     "n": "FRESH BUTTERBALL OR GRADE A TURKEYS",
-     "p": 2.44,
+     "m": "Walmart",
+     "n": "Great Value salted or unsalted butter 454 g",
+     "p": 4.97,
      "u": ""
     },
     {
-     "m": "Sobeys",
-     "n": "Frozen Turkey",
-     "p": 2.77,
+     "m": "No Frills",
+     "n": "LACTANTIA BUTTER, 454 G",
+     "p": 4.99,
      "u": ""
     }
    ]
@@ -134,12 +134,6 @@
    "max": null,
    "hit": false,
    "deals": [
-    {
-     "m": "Real Canadian Superstore",
-     "n": "FRENCH OR ITALIAN BREAD, 370-568 G",
-     "p": 1.5,
-     "u": ""
-    },
     {
      "m": "A1 Cash + Carry",
      "n": "BREAD BASKET STAINLESS STEEL",
@@ -151,6 +145,12 @@
      "n": "WONDER WHITE or WHOLE WHEAT BREAD",
      "p": 2.49,
      "u": "/ea, saturday, december 26 & sunday, december 27 only!"
+    },
+    {
+     "m": "No Frills",
+     "n": "WONDER BREAD 675 g or BUNS 8's",
+     "p": 2.5,
+     "u": ""
     }
    ]
   },
@@ -160,22 +160,22 @@
    "hit": false,
    "deals": [
     {
-     "m": "Sobeys",
-     "n": "Twice Baked Potatoes",
-     "p": 1,
-     "u": ""
-    },
-    {
      "m": "No Frills",
-     "n": "BEN'S ORIGINAL FAST & FANCY RICE, 132 g or IDAHOAN MASHED POTATOES, 113 g",
+     "n": "BEN'S ORIGINAL FAST & FANCY RICE, 132 G OR IDAHOAN MASHED POTATOES, 113 G",
      "p": 1,
      "u": ""
     },
     {
-     "m": "Giant Tiger",
-     "n": "10 lb bagged russet potatoes",
-     "p": 1.44,
+     "m": "Food Basics",
+     "n": "IDAHOAN MASHED POTATO MIX",
+     "p": 1.49,
      "u": ""
+    },
+    {
+     "m": "Food Basics",
+     "n": "LPC POTATOES",
+     "p": 2.99,
+     "u": "/ea"
     }
    ]
   },
@@ -184,12 +184,6 @@
    "max": null,
    "hit": false,
    "deals": [
-    {
-     "m": "Farm Boy",
-     "n": "Farm Boy™ Cranberry Apple Sausage Stuffing",
-     "p": 1.39,
-     "u": ""
-    },
     {
      "m": "Walmart",
      "n": "Bulk Honeycrisp apples",
@@ -201,6 +195,12 @@
      "n": "PRODUCT OF ONTARIO Red Prince Apples",
      "p": 1.99,
      "u": "/lb"
+    },
+    {
+     "m": "FreshCo",
+     "n": "Ambrosia or Red Delicious Apples Product of Ontario, Canada Extra Fancy 4.39/kg",
+     "p": 1.99,
+     "u": ""
     }
    ]
   }
