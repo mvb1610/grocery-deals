@@ -1,12 +1,12 @@
-Niagara grocery deals, week of Thu, Dec 24: 3580 deals from 24 flyers.
+Niagara grocery deals, week of Thu, Dec 24: 3566 deals from 24 flyers.
 
 chicken breast: $5.99/lb at Commisso's Fresh Foods (Fresh Ontario Poultry Boneless Skinless ); $7.49/lb at Foodland (COMPLIMENTS AIR-CHILLED Split Chicken Br); $9.99/lb 22.02/kg at Farm Boy (Farm Boy™ Stuffed Chicken Breast)
-ground beef: $5.99/lb at Big Red Markets (FRESH GROUND TRIPLE MIX BEEF-PORK-VEAL); $6.99/lb at Sobeys (Fresh Medium Ground Chuck Beef); $7.49/lb at Food Basics (MEDIUM GROUND BEEF FAMILY PACK)
-eggs: $2.00/ea at Food Basics (SELECTION LARGE EGGS); $2.98/ea at Food Basics (SELECTION LARGE EGGS); $3.49/ea at Shoppers Drug Mart (GRADE "A" LARGE WHITE EGGS)
-milk: $3.49 at Food Basics (DIVYA PEANUT CHIKKI OR PARLIAMENT MILK R); $5.98 at Walmart (NATREL Fine-filtered milk); $5.99 at No Frills (NEILSON TRUTASTE, 4 L, LACTOSE FREE MILK)
+ground beef: $5.99/lb at Big Red Markets (FRESH GROUND TRIPLE MIX BEEF-PORK-VEAL); $6.99/lb at Sobeys (Fresh Medium Ground Chuck Beef); $7.99/lb at Foodland (Family Size Lean Ground Beef)
+eggs: $3.49/ea at Shoppers Drug Mart (GRADE "A" LARGE WHITE EGGS); $4.99/ea at Metro (BURNBRAE EGGS2GO!); $4.99 at Food Basics (BURNBRAE HARD BOILED PEELED EGGS)
+milk: $4.99/ea at Food Basics (LACTANTIA LACTOSE FREE MILK OR OASIS ORA); $5.98 at Walmart (NATREL Fine-filtered milk); $5.99/ea at Food Basics (LACTANTIA ULTRA PUR MILK)
 butter: $3.29 at Shoppers Drug Mart (WALKERS ALL-BUTTER SHORTBREAD (150g), LO); $4.97 at Walmart (Great Value salted or unsalted butter 45); $4.99 at No Frills (LACTANTIA BUTTER, 454 G)
 bread: $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL); $2.49/ea, saturday, december 26 & sunday, december 27 only! at Shoppers Drug Mart (WONDER WHITE or WHOLE WHEAT BREAD); $2.50 at No Frills (WONDER BREAD 675 g or BUNS 8's)
-potatoes: $1.00 at No Frills (BEN'S ORIGINAL FAST & FANCY RICE, 132 G ); $1.49 at Food Basics (IDAHOAN MASHED POTATO MIX); $2.99/ea at Food Basics (LPC POTATOES)
+potatoes: $1.00 at No Frills (BEN'S ORIGINAL FAST & FANCY RICE, 132 G ); $2.99/ea at Food Basics (LITTLE POTATO CO. POTATOES); $3.00 at Your Independent Grocer (CAVENDISH FARMS POTATOES OR GREEN GIANT )
 apples: $1.98/lb at Walmart (Bulk Honeycrisp apples); $1.99/lb at Foodland (PRODUCT OF ONTARIO Red Prince Apples); $1.99 at FreshCo (Ambrosia or Red Delicious Apples Product)
 
 Open the app: https://mvb1610.github.io/grocery-deals/

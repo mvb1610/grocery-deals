@@ -1,7 +1,7 @@
 {
  "week": "2026-12-24",
- "generated": "2026-12-25T17:14:53.412Z",
- "deals": 3580,
+ "generated": "2026-12-26T16:26:05.592Z",
+ "deals": 3566,
  "flyers": 24,
  "lines": [
   {
@@ -47,9 +47,9 @@
      "u": "/lb"
     },
     {
-     "m": "Food Basics",
-     "n": "MEDIUM GROUND BEEF FAMILY PACK",
-     "p": 7.49,
+     "m": "Foodland",
+     "n": "Family Size Lean Ground Beef",
+     "p": 7.99,
      "u": "/lb"
     }
    ]
@@ -60,22 +60,22 @@
    "hit": false,
    "deals": [
     {
-     "m": "Food Basics",
-     "n": "SELECTION LARGE EGGS",
-     "p": 2,
-     "u": "/ea"
-    },
-    {
-     "m": "Food Basics",
-     "n": "SELECTION LARGE EGGS",
-     "p": 2.98,
-     "u": "/ea"
-    },
-    {
      "m": "Shoppers Drug Mart",
      "n": "GRADE \"A\" LARGE WHITE EGGS",
      "p": 3.49,
      "u": "/ea"
+    },
+    {
+     "m": "Metro",
+     "n": "BURNBRAE EGGS2GO!",
+     "p": 4.99,
+     "u": "/ea"
+    },
+    {
+     "m": "Food Basics",
+     "n": "BURNBRAE HARD BOILED PEELED EGGS",
+     "p": 4.99,
+     "u": ""
     }
    ]
   },
@@ -86,9 +86,9 @@
    "deals": [
     {
      "m": "Food Basics",
-     "n": "DIVYA PEANUT CHIKKI OR PARLIAMENT MILK RUSK",
-     "p": 3.49,
-     "u": ""
+     "n": "LACTANTIA LACTOSE FREE MILK OR OASIS ORANGE JUICE",
+     "p": 4.99,
+     "u": "/ea"
     },
     {
      "m": "Walmart",
@@ -97,10 +97,10 @@
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "NEILSON TRUTASTE, 4 L, LACTOSE FREE MILK, 2 L OR PROTEIN MILK, 1.89 L",
+     "m": "Food Basics",
+     "n": "LACTANTIA ULTRA PUR MILK",
      "p": 5.99,
-     "u": ""
+     "u": "/ea"
     }
    ]
   },
@@ -167,15 +167,15 @@
     },
     {
      "m": "Food Basics",
-     "n": "IDAHOAN MASHED POTATO MIX",
-     "p": 1.49,
-     "u": ""
-    },
-    {
-     "m": "Food Basics",
-     "n": "LPC POTATOES",
+     "n": "LITTLE POTATO CO. POTATOES",
      "p": 2.99,
      "u": "/ea"
+    },
+    {
+     "m": "Your Independent Grocer",
+     "n": "CAVENDISH FARMS POTATOES OR GREEN GIANT VEGETABLES, 400-750 G",
+     "p": 3,
+     "u": ""
     }
    ]
   },
