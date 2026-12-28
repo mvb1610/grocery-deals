@@ -1,8 +1,8 @@
 {
  "week": "2026-12-24",
- "generated": "2026-12-27T16:58:30.666Z",
- "deals": 3566,
- "flyers": 24,
+ "generated": "2026-12-28T20:50:12.469Z",
+ "deals": 3496,
+ "flyers": 23,
  "lines": [
   {
    "q": "chicken breast",
@@ -60,12 +60,6 @@
    "hit": false,
    "deals": [
     {
-     "m": "Shoppers Drug Mart",
-     "n": "GRADE \"A\" LARGE WHITE EGGS",
-     "p": 3.49,
-     "u": "/ea"
-    },
-    {
      "m": "Metro",
      "n": "BURNBRAE EGGS2GO!",
      "p": 4.99,
@@ -76,6 +70,12 @@
      "n": "BURNBRAE HARD BOILED PEELED EGGS",
      "p": 4.99,
      "u": ""
+    },
+    {
+     "m": "Food Basics",
+     "n": "BURNBRAE EGG CREATIONS",
+     "p": 4.99,
+     "u": "/ea"
     }
    ]
   },
@@ -141,15 +141,15 @@
      "u": ""
     },
     {
-     "m": "Shoppers Drug Mart",
-     "n": "WONDER WHITE or WHOLE WHEAT BREAD",
-     "p": 2.49,
-     "u": "/ea, saturday, december 26 & sunday, december 27 only!"
-    },
-    {
      "m": "No Frills",
      "n": "WONDER BREAD 675 g or BUNS 8's",
      "p": 2.5,
+     "u": ""
+    },
+    {
+     "m": "FreshCo",
+     "n": "Natural Bakery Canadian Rye Bread 500 g",
+     "p": 2.79,
      "u": ""
     }
    ]
@@ -172,7 +172,7 @@
      "u": "/ea"
     },
     {
-     "m": "Your Independent Grocer",
+     "m": "Zehrs",
      "n": "CAVENDISH FARMS POTATOES OR GREEN GIANT VEGETABLES, 400-750 G",
      "p": 3,
      "u": ""
