@@ -1,8 +1,8 @@
 {
  "week": "2026-12-24",
- "generated": "2026-12-28T20:50:12.469Z",
- "deals": 3496,
- "flyers": 23,
+ "generated": "2026-12-29T18:03:17.536Z",
+ "deals": 4155,
+ "flyers": 26,
  "lines": [
   {
    "q": "chicken breast",
@@ -85,6 +85,12 @@
    "hit": false,
    "deals": [
     {
+     "m": "Real Canadian Superstore",
+     "n": "NO NAME® ICE MILK, 1.65 L",
+     "p": 4,
+     "u": ""
+    },
+    {
      "m": "Food Basics",
      "n": "LACTANTIA LACTOSE FREE MILK OR OASIS ORANGE JUICE",
      "p": 4.99,
@@ -95,12 +101,6 @@
      "n": "NATREL Fine-filtered milk",
      "p": 5.98,
      "u": ""
-    },
-    {
-     "m": "Food Basics",
-     "n": "LACTANTIA ULTRA PUR MILK",
-     "p": 5.99,
-     "u": "/ea"
     }
    ]
   },
@@ -141,15 +141,15 @@
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "WONDER BREAD 675 g or BUNS 8's",
+     "m": "Real Canadian Superstore",
+     "n": "WONDER BREAD OR BUNS",
      "p": 2.5,
      "u": ""
     },
     {
-     "m": "FreshCo",
-     "n": "Natural Bakery Canadian Rye Bread 500 g",
-     "p": 2.79,
+     "m": "Real Canadian Superstore",
+     "n": "NO NAME BREAD, 675 G",
+     "p": 2.5,
      "u": ""
     }
    ]
@@ -172,7 +172,7 @@
      "u": "/ea"
     },
     {
-     "m": "Zehrs",
+     "m": "Your Independent Grocer",
      "n": "CAVENDISH FARMS POTATOES OR GREEN GIANT VEGETABLES, 400-750 G",
      "p": 3,
      "u": ""
@@ -191,16 +191,16 @@
      "u": "/lb"
     },
     {
+     "m": "Real Canadian Superstore",
+     "n": "RED DELICIOUS APPLES",
+     "p": 1.99,
+     "u": "/lb $4.39/kg"
+    },
+    {
      "m": "Foodland",
      "n": "PRODUCT OF ONTARIO Red Prince Apples",
      "p": 1.99,
      "u": "/lb"
-    },
-    {
-     "m": "FreshCo",
-     "n": "Ambrosia or Red Delicious Apples Product of Ontario, Canada Extra Fancy 4.39/kg",
-     "p": 1.99,
-     "u": ""
     }
    ]
   }
