@@ -1,14 +1,20 @@
 {
  "week": "2026-12-24",
- "generated": "2026-12-29T18:03:17.536Z",
- "deals": 4155,
- "flyers": 26,
+ "generated": "2026-12-30T17:41:03.809Z",
+ "deals": 3991,
+ "flyers": 25,
  "lines": [
   {
    "q": "chicken breast",
    "max": null,
    "hit": false,
    "deals": [
+    {
+     "m": "No Frills",
+     "n": "CHICKEN BREAST, 1.25 kg, $10 per package",
+     "p": 3.63,
+     "u": "/lb"
+    },
     {
      "m": "Commisso's Fresh Foods",
      "n": "Fresh Ontario Poultry Boneless Skinless Chicken Breast",
@@ -20,12 +26,6 @@
      "n": "COMPLIMENTS AIR-CHILLED Split Chicken Breasts",
      "p": 7.49,
      "u": "/lb"
-    },
-    {
-     "m": "Farm Boy",
-     "n": "Farm Boy™ Stuffed Chicken Breast",
-     "p": 9.99,
-     "u": "/lb 22.02/kg"
     }
    ]
   },
@@ -41,16 +41,16 @@
      "u": "/lb"
     },
     {
-     "m": "Sobeys",
-     "n": "Fresh Medium Ground Chuck Beef",
+     "m": "Farm Boy",
+     "n": "Diamond Valley Grass Fed Lean Ground Beef",
      "p": 6.99,
-     "u": "/lb"
+     "u": "/pkg"
     },
     {
-     "m": "Foodland",
-     "n": "Family Size Lean Ground Beef",
-     "p": 7.99,
-     "u": "/lb"
+     "m": "No Frills",
+     "n": "BEYOND MEAT PLANT-BASED BURGERS, GROUND BEEF, SAUSAGES, CHICKEN TENDERS or STEAK TIPS, 226-400 g",
+     "p": 6.99,
+     "u": ""
     }
    ]
   },
@@ -97,9 +97,9 @@
      "u": "/ea"
     },
     {
-     "m": "Walmart",
-     "n": "NATREL Fine-filtered milk",
-     "p": 5.98,
+     "m": "No Frills",
+     "n": "LACTANTIA ULTRAPUR ULTRA-FILTERED MILK,1.5 L",
+     "p": 5.75,
      "u": ""
     }
    ]
@@ -141,8 +141,8 @@
      "u": ""
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "WONDER BREAD OR BUNS",
+     "m": "No Frills",
+     "n": "WONDER BREAD 675 g or BUNS 8's",
      "p": 2.5,
      "u": ""
     },
@@ -160,21 +160,21 @@
    "hit": false,
    "deals": [
     {
+     "m": "Giant Tiger",
+     "n": "Yellow Potatoes",
+     "p": 0.97,
+     "u": "/ea"
+    },
+    {
      "m": "No Frills",
      "n": "BEN'S ORIGINAL FAST & FANCY RICE, 132 G OR IDAHOAN MASHED POTATOES, 113 G",
      "p": 1,
      "u": ""
     },
     {
-     "m": "Food Basics",
-     "n": "LITTLE POTATO CO. POTATOES",
-     "p": 2.99,
-     "u": "/ea"
-    },
-    {
-     "m": "Your Independent Grocer",
-     "n": "CAVENDISH FARMS POTATOES OR GREEN GIANT VEGETABLES, 400-750 G",
-     "p": 3,
+     "m": "No Frills",
+     "n": "IDAHOAN MASHED POTATOES, 113 g or BEN'S RICE CUPS, 62/68 g",
+     "p": 1.5,
      "u": ""
     }
    ]
@@ -185,16 +185,16 @@
    "hit": false,
    "deals": [
     {
+     "m": "Farm Boy",
+     "n": "Ambrosia or Royal Gala Apples",
+     "p": 1.75,
+     "u": "/lb"
+    },
+    {
      "m": "Walmart",
      "n": "Bulk Honeycrisp apples",
      "p": 1.98,
      "u": "/lb"
-    },
-    {
-     "m": "Real Canadian Superstore",
-     "n": "RED DELICIOUS APPLES",
-     "p": 1.99,
-     "u": "/lb $4.39/kg"
     },
     {
      "m": "Foodland",

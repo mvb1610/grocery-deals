@@ -1,12 +1,12 @@
-Niagara grocery deals, week of Thu, Dec 24: 4155 deals from 26 flyers.
+Niagara grocery deals, week of Thu, Dec 24: 3991 deals from 25 flyers.
 
-chicken breast: $5.99/lb at Commisso's Fresh Foods (Fresh Ontario Poultry Boneless Skinless ); $7.49/lb at Foodland (COMPLIMENTS AIR-CHILLED Split Chicken Br); $9.99/lb 22.02/kg at Farm Boy (Farm Boy™ Stuffed Chicken Breast)
-ground beef: $5.99/lb at Big Red Markets (FRESH GROUND TRIPLE MIX BEEF-PORK-VEAL); $6.99/lb at Sobeys (Fresh Medium Ground Chuck Beef); $7.99/lb at Foodland (Family Size Lean Ground Beef)
+chicken breast: $3.63/lb at No Frills (CHICKEN BREAST, 1.25 kg, $10 per package); $5.99/lb at Commisso's Fresh Foods (Fresh Ontario Poultry Boneless Skinless ); $7.49/lb at Foodland (COMPLIMENTS AIR-CHILLED Split Chicken Br)
+ground beef: $5.99/lb at Big Red Markets (FRESH GROUND TRIPLE MIX BEEF-PORK-VEAL); $6.99/pkg at Farm Boy (Diamond Valley Grass Fed Lean Ground Bee); $6.99 at No Frills (BEYOND MEAT PLANT-BASED BURGERS, GROUND )
 eggs: $4.99/ea at Metro (BURNBRAE EGGS2GO!); $4.99 at Food Basics (BURNBRAE HARD BOILED PEELED EGGS); $4.99/ea at Food Basics (BURNBRAE EGG CREATIONS)
-milk: $4.00 at Real Canadian Superstore (NO NAME® ICE MILK, 1.65 L); $4.99/ea at Food Basics (LACTANTIA LACTOSE FREE MILK OR OASIS ORA); $5.98 at Walmart (NATREL Fine-filtered milk)
+milk: $4.00 at Real Canadian Superstore (NO NAME® ICE MILK, 1.65 L); $4.99/ea at Food Basics (LACTANTIA LACTOSE FREE MILK OR OASIS ORA); $5.75 at No Frills (LACTANTIA ULTRAPUR ULTRA-FILTERED MILK,1)
 butter: $3.29 at Shoppers Drug Mart (WALKERS ALL-BUTTER SHORTBREAD (150g), LO); $4.97 at Walmart (Great Value salted or unsalted butter 45); $4.99 at No Frills (LACTANTIA BUTTER, 454 G)
-bread: $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL); $2.50 at Real Canadian Superstore (WONDER BREAD OR BUNS); $2.50 at Real Canadian Superstore (NO NAME BREAD, 675 G)
-potatoes: $1.00 at No Frills (BEN'S ORIGINAL FAST & FANCY RICE, 132 G ); $2.99/ea at Food Basics (LITTLE POTATO CO. POTATOES); $3.00 at Your Independent Grocer (CAVENDISH FARMS POTATOES OR GREEN GIANT )
-apples: $1.98/lb at Walmart (Bulk Honeycrisp apples); $1.99/lb $4.39/kg at Real Canadian Superstore (RED DELICIOUS APPLES); $1.99/lb at Foodland (PRODUCT OF ONTARIO Red Prince Apples)
+bread: $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL); $2.50 at No Frills (WONDER BREAD 675 g or BUNS 8's); $2.50 at Real Canadian Superstore (NO NAME BREAD, 675 G)
+potatoes: $0.97/ea at Giant Tiger (Yellow Potatoes); $1.00 at No Frills (BEN'S ORIGINAL FAST & FANCY RICE, 132 G ); $1.50 at No Frills (IDAHOAN MASHED POTATOES, 113 g or BEN'S )
+apples: $1.75/lb at Farm Boy (Ambrosia or Royal Gala Apples); $1.98/lb at Walmart (Bulk Honeycrisp apples); $1.99/lb at Foodland (PRODUCT OF ONTARIO Red Prince Apples)
 
 Open the app: https://mvb1610.github.io/grocery-deals/
