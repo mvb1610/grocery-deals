@@ -1,8 +1,8 @@
 {
- "week": "2026-12-24",
- "generated": "2026-12-30T17:41:03.809Z",
- "deals": 3991,
- "flyers": 25,
+ "week": "2026-12-31",
+ "generated": "2026-12-31T17:54:59.691Z",
+ "deals": 4836,
+ "flyers": 29,
  "lines": [
   {
    "q": "chicken breast",
@@ -22,10 +22,10 @@
      "u": "/lb"
     },
     {
-     "m": "Foodland",
-     "n": "COMPLIMENTS AIR-CHILLED Split Chicken Breasts",
-     "p": 7.49,
-     "u": "/lb"
+     "m": "FreshCo",
+     "n": "Mina® Halal Frozen Chicken Breast Strips 552-600 g",
+     "p": 7,
+     "u": ""
     }
    ]
   },
@@ -35,22 +35,22 @@
    "hit": false,
    "deals": [
     {
+     "m": "Sobeys",
+     "n": "Fresh Regular Ground Beef",
+     "p": 4.99,
+     "u": "/lb"
+    },
+    {
+     "m": "FreshCo",
+     "n": "Our Promise Grass Fed Halal Medium Ground Beef 450 g",
+     "p": 4.99,
+     "u": ""
+    },
+    {
      "m": "Big Red Markets",
      "n": "FRESH GROUND TRIPLE MIX BEEF-PORK-VEAL",
      "p": 5.99,
      "u": "/lb"
-    },
-    {
-     "m": "Farm Boy",
-     "n": "Diamond Valley Grass Fed Lean Ground Beef",
-     "p": 6.99,
-     "u": "/pkg"
-    },
-    {
-     "m": "No Frills",
-     "n": "BEYOND MEAT PLANT-BASED BURGERS, GROUND BEEF, SAUSAGES, CHICKEN TENDERS or STEAK TIPS, 226-400 g",
-     "p": 6.99,
-     "u": ""
     }
    ]
   },
@@ -59,6 +59,12 @@
    "max": null,
    "hit": false,
    "deals": [
+    {
+     "m": "Shoppers Drug Mart",
+     "n": "GRADE \"A\" LARGE WHITE EGGS",
+     "p": 3.49,
+     "u": "/ea"
+    },
     {
      "m": "Metro",
      "n": "BURNBRAE EGGS2GO!",
@@ -70,12 +76,6 @@
      "n": "BURNBRAE HARD BOILED PEELED EGGS",
      "p": 4.99,
      "u": ""
-    },
-    {
-     "m": "Food Basics",
-     "n": "BURNBRAE EGG CREATIONS",
-     "p": 4.99,
-     "u": "/ea"
     }
    ]
   },
@@ -85,21 +85,21 @@
    "hit": false,
    "deals": [
     {
-     "m": "Real Canadian Superstore",
-     "n": "NO NAME® ICE MILK, 1.65 L",
-     "p": 4,
-     "u": ""
-    },
-    {
-     "m": "Food Basics",
-     "n": "LACTANTIA LACTOSE FREE MILK OR OASIS ORANGE JUICE",
-     "p": 4.99,
+     "m": "Shoppers Drug Mart",
+     "n": "NEILSON CREAM or MILK2GO",
+     "p": 2.79,
      "u": "/ea"
     },
     {
-     "m": "No Frills",
-     "n": "LACTANTIA ULTRAPUR ULTRA-FILTERED MILK,1.5 L",
-     "p": 5.75,
+     "m": "FreshCo",
+     "n": "Aman's Milk or Suji Rusk 600 g",
+     "p": 3.99,
+     "u": ""
+    },
+    {
+     "m": "Real Canadian Superstore",
+     "n": "NO NAME® ICE MILK, 1.65 L",
+     "p": 4,
      "u": ""
     }
    ]
@@ -111,14 +111,14 @@
    "deals": [
     {
      "m": "Shoppers Drug Mart",
-     "n": "WALKERS ALL-BUTTER SHORTBREAD (150g), LOACKER (175g) or VOORTMAN BAKERY (300g) WAFERS",
-     "p": 3.29,
-     "u": ""
+     "n": "NO NAME BUTTER",
+     "p": 4.99,
+     "u": "/ea saturday, january 2 & sunday, january 3 only!"
     },
     {
-     "m": "Walmart",
-     "n": "Great Value salted or unsalted butter 454 g",
-     "p": 4.97,
+     "m": "Foodland",
+     "n": "Spreadables Butter",
+     "p": 4.99,
      "u": ""
     },
     {
@@ -135,21 +135,21 @@
    "hit": false,
    "deals": [
     {
-     "m": "A1 Cash + Carry",
-     "n": "BREAD BASKET STAINLESS STEEL",
+     "m": "Foodland",
+     "n": "White or 100% Whole Wheat Bread",
+     "p": 1.99,
+     "u": ""
+    },
+    {
+     "m": "FreshCo",
+     "n": "Dempster's Hamburger Buns 4pk, White or Whole Wheat Bread 380g or English Muffins 6pk",
      "p": 2,
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "WONDER BREAD 675 g or BUNS 8's",
-     "p": 2.5,
-     "u": ""
-    },
-    {
-     "m": "Real Canadian Superstore",
-     "n": "NO NAME BREAD, 675 G",
-     "p": 2.5,
+     "m": "A1 Cash + Carry",
+     "n": "BREAD BASKET STAINLESS STEEL",
+     "p": 2,
      "u": ""
     }
    ]
@@ -172,10 +172,10 @@
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "IDAHOAN MASHED POTATOES, 113 g or BEN'S RICE CUPS, 62/68 g",
-     "p": 1.5,
-     "u": ""
+     "m": "Sobeys",
+     "n": "Bulk Potatoes",
+     "p": 1.47,
+     "u": "/lb"
     }
    ]
   },
@@ -185,21 +185,21 @@
    "hit": false,
    "deals": [
     {
+     "m": "Pupo's Food Market",
+     "n": "LOCAL GROWN ROYAL GALA APPLES",
+     "p": 1,
+     "u": ""
+    },
+    {
+     "m": "Sobeys",
+     "n": "Red Prince Apples",
+     "p": 1.44,
+     "u": "/lb"
+    },
+    {
      "m": "Farm Boy",
      "n": "Ambrosia or Royal Gala Apples",
      "p": 1.75,
-     "u": "/lb"
-    },
-    {
-     "m": "Walmart",
-     "n": "Bulk Honeycrisp apples",
-     "p": 1.98,
-     "u": "/lb"
-    },
-    {
-     "m": "Foodland",
-     "n": "PRODUCT OF ONTARIO Red Prince Apples",
-     "p": 1.99,
      "u": "/lb"
     }
    ]
