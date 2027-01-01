@@ -1,8 +1,8 @@
 {
  "week": "2026-12-31",
- "generated": "2026-12-31T17:54:59.691Z",
- "deals": 4836,
- "flyers": 29,
+ "generated": "2027-01-01T18:13:46.420Z",
+ "deals": 3884,
+ "flyers": 24,
  "lines": [
   {
    "q": "chicken breast",
@@ -16,15 +16,15 @@
      "u": "/lb"
     },
     {
-     "m": "Commisso's Fresh Foods",
-     "n": "Fresh Ontario Poultry Boneless Skinless Chicken Breast",
-     "p": 5.99,
-     "u": "/lb"
-    },
-    {
      "m": "FreshCo",
      "n": "Mina® Halal Frozen Chicken Breast Strips 552-600 g",
      "p": 7,
+     "u": ""
+    },
+    {
+     "m": "No Frills",
+     "n": "MARCANGELO CHICKEN BREAST PORTIONS, 300 g",
+     "p": 7.79,
      "u": ""
     }
    ]
@@ -47,9 +47,9 @@
      "u": ""
     },
     {
-     "m": "Big Red Markets",
-     "n": "FRESH GROUND TRIPLE MIX BEEF-PORK-VEAL",
-     "p": 5.99,
+     "m": "Commisso's Fresh Foods",
+     "n": "Fresh Store Ground Combination Lean Ground Veal, Beef & Pork",
+     "p": 4.99,
      "u": "/lb"
     }
    ]
@@ -72,8 +72,8 @@
      "u": "/ea"
     },
     {
-     "m": "Food Basics",
-     "n": "BURNBRAE HARD BOILED PEELED EGGS",
+     "m": "Foodland",
+     "n": "COMPLIMENTS Egg Whites",
      "p": 4.99,
      "u": ""
     }
@@ -97,9 +97,9 @@
      "u": ""
     },
     {
-     "m": "Real Canadian Superstore",
-     "n": "NO NAME® ICE MILK, 1.65 L",
-     "p": 4,
+     "m": "Commisso's Fresh Foods",
+     "n": "Lactantia PurFiltre Milk",
+     "p": 3.99,
      "u": ""
     }
    ]
@@ -122,9 +122,9 @@
      "u": ""
     },
     {
-     "m": "No Frills",
-     "n": "LACTANTIA BUTTER, 454 G",
-     "p": 4.99,
+     "m": "Zehrs",
+     "n": "BUTTER POTATOES GOLD, RUSSET OR RED, 5 LB BAG",
+     "p": 5,
      "u": ""
     }
    ]
@@ -147,10 +147,10 @@
      "u": ""
     },
     {
-     "m": "A1 Cash + Carry",
-     "n": "BREAD BASKET STAINLESS STEEL",
-     "p": 2,
-     "u": ""
+     "m": "Food Basics",
+     "n": "SELECTION BREAD",
+     "p": 2.48,
+     "u": "/ea"
     }
    ]
   },
@@ -166,16 +166,16 @@
      "u": "/ea"
     },
     {
-     "m": "No Frills",
-     "n": "BEN'S ORIGINAL FAST & FANCY RICE, 132 G OR IDAHOAN MASHED POTATOES, 113 G",
-     "p": 1,
-     "u": ""
-    },
-    {
      "m": "Sobeys",
      "n": "Bulk Potatoes",
      "p": 1.47,
      "u": "/lb"
+    },
+    {
+     "m": "No Frills",
+     "n": "IDAHOAN MASHED POTATOES, 113 g or BEN'S RICE CUPS, 62/68 g",
+     "p": 1.5,
+     "u": ""
     }
    ]
   },

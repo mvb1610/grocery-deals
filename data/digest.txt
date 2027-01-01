@@ -1,12 +1,12 @@
-Niagara grocery deals, week of Thu, Dec 31: 4836 deals from 29 flyers.
+Niagara grocery deals, week of Thu, Dec 31: 3884 deals from 24 flyers.
 
-chicken breast: $3.63/lb at No Frills (CHICKEN BREAST, 1.25 kg, $10 per package); $5.99/lb at Commisso's Fresh Foods (Fresh Ontario Poultry Boneless Skinless ); $7.00 at FreshCo (Mina® Halal Frozen Chicken Breast Strips)
-ground beef: $4.99/lb at Sobeys (Fresh Regular Ground Beef); $4.99 at FreshCo (Our Promise Grass Fed Halal Medium Groun); $5.99/lb at Big Red Markets (FRESH GROUND TRIPLE MIX BEEF-PORK-VEAL)
-eggs: $3.49/ea at Shoppers Drug Mart (GRADE "A" LARGE WHITE EGGS); $4.99/ea at Metro (BURNBRAE EGGS2GO!); $4.99 at Food Basics (BURNBRAE HARD BOILED PEELED EGGS)
-milk: $2.79/ea at Shoppers Drug Mart (NEILSON CREAM or MILK2GO); $3.99 at FreshCo (Aman's Milk or Suji Rusk 600 g); $4.00 at Real Canadian Superstore (NO NAME® ICE MILK, 1.65 L)
-butter: $4.99/ea saturday, january 2 & sunday, january 3 only! at Shoppers Drug Mart (NO NAME BUTTER); $4.99 at Foodland (Spreadables Butter); $4.99 at No Frills (LACTANTIA BUTTER, 454 G)
-bread: $1.99 at Foodland (White or 100% Whole Wheat Bread); $2.00 at FreshCo (Dempster's Hamburger Buns 4pk, White or ); $2.00 at A1 Cash + Carry (BREAD BASKET STAINLESS STEEL)
-potatoes: $0.97/ea at Giant Tiger (Yellow Potatoes); $1.00 at No Frills (BEN'S ORIGINAL FAST & FANCY RICE, 132 G ); $1.47/lb at Sobeys (Bulk Potatoes)
+chicken breast: $3.63/lb at No Frills (CHICKEN BREAST, 1.25 kg, $10 per package); $7.00 at FreshCo (Mina® Halal Frozen Chicken Breast Strips); $7.79 at No Frills (MARCANGELO CHICKEN BREAST PORTIONS, 300 )
+ground beef: $4.99/lb at Sobeys (Fresh Regular Ground Beef); $4.99 at FreshCo (Our Promise Grass Fed Halal Medium Groun); $4.99/lb at Commisso's Fresh Foods (Fresh Store Ground Combination Lean Grou)
+eggs: $3.49/ea at Shoppers Drug Mart (GRADE "A" LARGE WHITE EGGS); $4.99/ea at Metro (BURNBRAE EGGS2GO!); $4.99 at Foodland (COMPLIMENTS Egg Whites)
+milk: $2.79/ea at Shoppers Drug Mart (NEILSON CREAM or MILK2GO); $3.99 at FreshCo (Aman's Milk or Suji Rusk 600 g); $3.99 at Commisso's Fresh Foods (Lactantia PurFiltre Milk)
+butter: $4.99/ea saturday, january 2 & sunday, january 3 only! at Shoppers Drug Mart (NO NAME BUTTER); $4.99 at Foodland (Spreadables Butter); $5.00 at Zehrs (BUTTER POTATOES GOLD, RUSSET OR RED, 5 L)
+bread: $1.99 at Foodland (White or 100% Whole Wheat Bread); $2.00 at FreshCo (Dempster's Hamburger Buns 4pk, White or ); $2.48/ea at Food Basics (SELECTION BREAD)
+potatoes: $0.97/ea at Giant Tiger (Yellow Potatoes); $1.47/lb at Sobeys (Bulk Potatoes); $1.50 at No Frills (IDAHOAN MASHED POTATOES, 113 g or BEN'S )
 apples: $1.00 at Pupo's Food Market (LOCAL GROWN ROYAL GALA APPLES); $1.44/lb at Sobeys (Red Prince Apples); $1.75/lb at Farm Boy (Ambrosia or Royal Gala Apples)
 
 Open the app: https://mvb1610.github.io/grocery-deals/
